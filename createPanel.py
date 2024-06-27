@@ -50,8 +50,10 @@ def parse_correspondance(corres_file):
             #print (len(refs[tab[3]].seq))
             #print("###########")
             
-            #SARS_coronavirus_1_2     TGTTGGACTGAGACTGACCT   GCCTCATAAAACTCAGGTTCCC  SARS_coronavirus.fasta  SARS-cov2a      15793   16166
-            #tabgenes["adeno1"]= {"start": 1, "end": 30,"strand":1,"refs":"adneno1"}
+            #SARS_coronavirus_1_2	 TGTTGGACTGAGACTGACCT	GCCTCATAAAACTCAGGTTCCC	SARS_coronavirus.fasta	SARS-cov2	SARS-cov2a	15793	16166
+            #SARS_coronavirus_1_2	 AGGTGACTATGGTGATGCTGT	GACTCTTACCAGTACCAGGTGG	SARS_coronavirus.fasta	SARS-cov2	SARS-cov2b	16800	17062
+            #SARS_coronavirus_1_2	CATTCCCACCAACAGAGCCT	TGGCTCTTTCAAGTCCTCCC	SARS_coronavirus.fasta	SARS-cov2	SARS-cov2c	29292	29654
+            # #tabgenes["adeno1"]= {"start": 1, "end": 30,"strand":1,"refs":"adneno1"}
             
             
             
@@ -60,22 +62,24 @@ def parse_correspondance(corres_file):
 
                 shift -= len(refs[tab[3]].seq)+1
 
-                start = shift + int(tab[5])
-                end = shift + int(tab[6])
+                start = shift + int(tab[6])
+                end = shift + int(tab[7])
                 # primers -> start end
                 amplicons.append([start,end]);
+
+                tabgenes[tab[4]]["amplis"] += ","+tab[5]
 
                 shift = shift + len(refs[tab[3]].seq)+1
 
             else:
                 
-                start = shift + int(tab[5])
-                end = shift + int(tab[6])
+                start = shift + int(tab[6])
+                end = shift + int(tab[7])
                 # primers -> start end
                 amplicons.append([start,end]);
 
                 
-                tabgenes[tab[4]]= {"start": shift, "end":shift +len(refs[tab[3]].seq),"strand":1,"refs":tab[4]}
+                tabgenes[tab[4]]= {"start": shift, "end":shift +len(refs[tab[3]].seq),"strand":1,"refs":tab[4],"amplis":tab[5]}
                 refs[tab[3]].id = tab[4]
                 refs[tab[3]].name = ""
                 refs[tab[3]].description = ""
