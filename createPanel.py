@@ -57,41 +57,41 @@ def parse_correspondance(corres_file):
             
             
             
-            if(tab[3] == tmpder):
-                print (tab[3])
+            if(tab[4] == tmpder):
+                print (tab[4])
 
-                shift -= len(refs[tab[3]].seq)+1
+                shift -= len(refs[tab[4]].seq)+1
 
-                start = shift + int(tab[6])
-                end = shift + int(tab[7])
+                start = shift + int(tab[7])
+                end = shift + int(tab[8])
                 # primers -> start end
                 amplicons.append([start,end]);
 
-                tabgenes[tab[4]]["amplis"] += ","+tab[5]
+                tabgenes[tab[5]]["amplis"] += ","+tab[6]
 
-                shift = shift + len(refs[tab[3]].seq)+1
+                shift = shift + len(refs[tab[4]].seq)+1
 
             else:
                 
-                start = shift + int(tab[6])
-                end = shift + int(tab[7])
+                start = shift + int(tab[7])
+                end = shift + int(tab[8])
                 # primers -> start end
                 amplicons.append([start,end]);
 
                 
-                tabgenes[tab[4]]= {"start": shift, "end":shift +len(refs[tab[3]].seq),"strand":1,"refs":tab[4],"amplis":tab[5]}
-                refs[tab[3]].id = tab[4]
-                refs[tab[3]].name = ""
-                refs[tab[3]].description = ""
+                tabgenes[tab[5]]= {"start": shift, "end":shift +len(refs[tab[4]].seq),"strand":1,"refs":tab[5],"amplis":tab[6]}
+                refs[tab[4]].id = tab[5]
+                refs[tab[4]].name = ""
+                refs[tab[4]].description = ""
 
-                print(refs[tab[3]])
+                print(refs[tab[4]])
                 print("-------")
-                shift = shift + len(refs[tab[3]].seq)+1
+                shift = shift + len(refs[tab[4]].seq)+1
 
             
             
 
-            tmpder = tab[3]
+            tmpder = tab[4]
 
             #if tab[0] != "pos":
         label["length"] =shift-1
@@ -138,51 +138,3 @@ if __name__ == "__main__":
 
     SeqIO.write(records, "references.fasta", "fasta")
 
-    #print(json.dumps(label, indent=4))
-    #print(json.dumps(primers, indent=4))
-
-    
-    #print (WT[1])
-    #i =26654
-    #if (i in WT):
-    #    print ("ok")
-
-    #print aa["Glu"] 
-    
-
-    
-
-
-
-
-
-
-
-# genomes.json
-
-# label={}
-# label["label"]="PAN VHF"
-# label["length"]=29220
-# tab={}
-
-
-# tab["adeno1"]= {"start": 1, "end": 30,"strand":1,"refs":"adneno1"}
-# tab["adeno2"]= {"start": 1, "end": 30,"strand":1,"refs":"adneno1"}
-
-
-# label["genes"]=tab
-
-# print(json.dumps(label, indent=4))
-
-
-# primer ={}
-# primer["name"]="PAN VHF"
-# amplicons=[]
-
-# tab1 =[0,1]
-# tab2 =[2,6]
-# amplicons.append(tab1)
-# amplicons.append(tab2)
-# primer["amplicons"]=amplicons
-
-# print(json.dumps(primer, indent=4))
