@@ -5,7 +5,7 @@
 ## Name
 createPanel
 ## Description
-create a design panel for rampart (https://gitlab.pasteur.fr/plechat/rampart)
+create a design panel for VisPan (https://gitlab.pasteur.fr/plechat/VisPan)
 
 ## Installation
 pip install -r requirements. txt
