@@ -5,7 +5,7 @@
 ## Name
 createPanel
 ## Description
-create a design panel for VisPan (https://gitlab.pasteur.fr/plechat/cibu-detection/VisPan)
+create a design panel for VisPan (https://gitlab.pasteur.fr/cibu-detection/VisPan)
 
 The **panels** directory contains the configuration files for respiratory symptoms, haemorrhagic fevers, and vesicle-forming pathogens panels.
 
