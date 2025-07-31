@@ -1,0 +1,69 @@
+{
+    "label": "Panel Pox Juin 2025",
+    "length": 14168,
+    "genes": {
+        "Mine": {
+            "start": 1,
+            "end": 1476,
+            "strand": 1,
+            "refs": "Mine",
+            "amplis": "Mine"
+        },
+        "Y71": {
+            "start": 1477,
+            "end": 3246,
+            "strand": 1,
+            "refs": "Y71",
+            "amplis": "Y71"
+        },
+        "R60": {
+            "start": 3247,
+            "end": 4891,
+            "strand": 1,
+            "refs": "R60",
+            "amplis": "R60"
+        },
+        "ORF45": {
+            "start": 4892,
+            "end": 6413,
+            "strand": 1,
+            "refs": "ORF45",
+            "amplis": "ORF45"
+        },
+        "Chem": {
+            "start": 6414,
+            "end": 7984,
+            "strand": 1,
+            "refs": "Chem",
+            "amplis": "Chem"
+        },
+        "ORF27": {
+            "start": 7985,
+            "end": 9436,
+            "strand": 1,
+            "refs": "ORF27",
+            "amplis": "ORF27"
+        },
+        "B100": {
+            "start": 9437,
+            "end": 10792,
+            "strand": 1,
+            "refs": "B100",
+            "amplis": "B100"
+        },
+        "R56": {
+            "start": 10793,
+            "end": 12441,
+            "strand": 1,
+            "refs": "R56",
+            "amplis": "R56"
+        },
+        "m8121": {
+            "start": 12442,
+            "end": 14168,
+            "strand": 1,
+            "refs": "m8121",
+            "amplis": "m8121"
+        }
+    }
+}

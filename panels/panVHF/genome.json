@@ -1,0 +1,3688 @@
+{
+    "label": "Panel VHF Juin 2025",
+    "length": 180163,
+    "genes": {
+        "adeno_A_A": {
+            "start": 1,
+            "end": 368,
+            "strand": 1,
+            "refs": "adeno_A_A",
+            "amplis": "adeno_A_A"
+        },
+        "adeno_B_B": {
+            "start": 369,
+            "end": 702,
+            "strand": 1,
+            "refs": "adeno_B_B",
+            "amplis": "adeno_B_B"
+        },
+        "adeno_C_A": {
+            "start": 703,
+            "end": 1064,
+            "strand": 1,
+            "refs": "adeno_C_A",
+            "amplis": "adeno_C_A"
+        },
+        "adeno_D_B": {
+            "start": 1065,
+            "end": 1399,
+            "strand": 1,
+            "refs": "adeno_D_B",
+            "amplis": "adeno_D_B"
+        },
+        "adeno_E_A": {
+            "start": 1400,
+            "end": 1775,
+            "strand": 1,
+            "refs": "adeno_E_A",
+            "amplis": "adeno_E_A"
+        },
+        "adeno_E_B": {
+            "start": 1776,
+            "end": 1998,
+            "strand": 1,
+            "refs": "adeno_E_B",
+            "amplis": "adeno_E_B"
+        },
+        "adeno_F_A": {
+            "start": 1999,
+            "end": 2329,
+            "strand": 1,
+            "refs": "adeno_F_A",
+            "amplis": "adeno_F_A"
+        },
+        "adeno_F_B": {
+            "start": 2330,
+            "end": 2682,
+            "strand": 1,
+            "refs": "adeno_F_B",
+            "amplis": "adeno_F_B"
+        },
+        "adeno_G_A": {
+            "start": 2683,
+            "end": 3017,
+            "strand": 1,
+            "refs": "adeno_G_A",
+            "amplis": "adeno_G_A"
+        },
+        "adeno_H_B": {
+            "start": 3018,
+            "end": 3393,
+            "strand": 1,
+            "refs": "adeno_H_B",
+            "amplis": "adeno_H_B"
+        },
+        "adeno_I_A": {
+            "start": 3394,
+            "end": 3768,
+            "strand": 1,
+            "refs": "adeno_I_A",
+            "amplis": "adeno_I_A"
+        },
+        "adeno_J_B": {
+            "start": 3769,
+            "end": 4142,
+            "strand": 1,
+            "refs": "adeno_J_B",
+            "amplis": "adeno_J_B"
+        },
+        "BFV_1_A": {
+            "start": 4143,
+            "end": 4507,
+            "strand": 1,
+            "refs": "BFV_1_A",
+            "amplis": "BFV_1_A"
+        },
+        "BFV_2_A": {
+            "start": 4508,
+            "end": 4839,
+            "strand": 1,
+            "refs": "BFV_2_A",
+            "amplis": "BFV_2_A"
+        },
+        "BFV_2_B": {
+            "start": 4840,
+            "end": 5196,
+            "strand": 1,
+            "refs": "BFV_2_B",
+            "amplis": "BFV_2_B"
+        },
+        "ChikV_10_A": {
+            "start": 5197,
+            "end": 5505,
+            "strand": 1,
+            "refs": "ChikV_10_A",
+            "amplis": "ChikV_10_A"
+        },
+        "ChikV_10_B": {
+            "start": 5506,
+            "end": 5698,
+            "strand": 1,
+            "refs": "ChikV_10_B",
+            "amplis": "ChikV_10_B"
+        },
+        "ChikV_12_A": {
+            "start": 5699,
+            "end": 5967,
+            "strand": 1,
+            "refs": "ChikV_12_A",
+            "amplis": "ChikV_12_A"
+        },
+        "ChikV_12_B": {
+            "start": 5968,
+            "end": 6298,
+            "strand": 1,
+            "refs": "ChikV_12_B",
+            "amplis": "ChikV_12_B"
+        },
+        "ChikV_13_A": {
+            "start": 6299,
+            "end": 6468,
+            "strand": 1,
+            "refs": "ChikV_13_A",
+            "amplis": "ChikV_13_A"
+        },
+        "ChikV_13_B": {
+            "start": 6469,
+            "end": 6776,
+            "strand": 1,
+            "refs": "ChikV_13_B",
+            "amplis": "ChikV_13_B"
+        },
+        "ChikV_14_B": {
+            "start": 6777,
+            "end": 7143,
+            "strand": 1,
+            "refs": "ChikV_14_B",
+            "amplis": "ChikV_14_B"
+        },
+        "ChikV_1_A": {
+            "start": 7144,
+            "end": 7435,
+            "strand": 1,
+            "refs": "ChikV_1_A",
+            "amplis": "ChikV_1_A"
+        },
+        "ChikV_4_A": {
+            "start": 7436,
+            "end": 7802,
+            "strand": 1,
+            "refs": "ChikV_4_A",
+            "amplis": "ChikV_4_A"
+        },
+        "ChikV_5_B": {
+            "start": 7803,
+            "end": 8075,
+            "strand": 1,
+            "refs": "ChikV_5_B",
+            "amplis": "ChikV_5_B"
+        },
+        "ChikV_6_A": {
+            "start": 8076,
+            "end": 8384,
+            "strand": 1,
+            "refs": "ChikV_6_A",
+            "amplis": "ChikV_6_A"
+        },
+        "ChikV_6_B": {
+            "start": 8385,
+            "end": 8584,
+            "strand": 1,
+            "refs": "ChikV_6_B",
+            "amplis": "ChikV_6_B"
+        },
+        "ChikV_7_A": {
+            "start": 8585,
+            "end": 8881,
+            "strand": 1,
+            "refs": "ChikV_7_A",
+            "amplis": "ChikV_7_A"
+        },
+        "ChikV_9_B": {
+            "start": 8882,
+            "end": 9079,
+            "strand": 1,
+            "refs": "ChikV_9_B",
+            "amplis": "ChikV_9_B"
+        },
+        "MayoV_10_A": {
+            "start": 9080,
+            "end": 9443,
+            "strand": 1,
+            "refs": "MayoV_10_A",
+            "amplis": "MayoV_10_A"
+        },
+        "MayoV_2_B": {
+            "start": 9444,
+            "end": 9681,
+            "strand": 1,
+            "refs": "MayoV_2_B",
+            "amplis": "MayoV_2_B"
+        },
+        "MayoV_3a_A": {
+            "start": 9682,
+            "end": 10208,
+            "strand": 1,
+            "refs": "MayoV_3a_A",
+            "amplis": "MayoV_3a_A"
+        },
+        "MayoV_3_B": {
+            "start": 10209,
+            "end": 10427,
+            "strand": 1,
+            "refs": "MayoV_3_B",
+            "amplis": "MayoV_3_B"
+        },
+        "MayoV_4_B": {
+            "start": 10428,
+            "end": 10597,
+            "strand": 1,
+            "refs": "MayoV_4_B",
+            "amplis": "MayoV_4_B"
+        },
+        "MayoV_5_B": {
+            "start": 10598,
+            "end": 10839,
+            "strand": 1,
+            "refs": "MayoV_5_B",
+            "amplis": "MayoV_5_B"
+        },
+        "MayoV_6_A": {
+            "start": 10840,
+            "end": 11179,
+            "strand": 1,
+            "refs": "MayoV_6_A",
+            "amplis": "MayoV_6_A"
+        },
+        "MayoV_6_B": {
+            "start": 11180,
+            "end": 11476,
+            "strand": 1,
+            "refs": "MayoV_6_B",
+            "amplis": "MayoV_6_B"
+        },
+        "MayoV_8_A": {
+            "start": 11477,
+            "end": 11679,
+            "strand": 1,
+            "refs": "MayoV_8_A",
+            "amplis": "MayoV_8_A"
+        },
+        "MayoV_8_B": {
+            "start": 11680,
+            "end": 12055,
+            "strand": 1,
+            "refs": "MayoV_8_B",
+            "amplis": "MayoV_8_B"
+        },
+        "MayoV_9_A": {
+            "start": 12056,
+            "end": 12370,
+            "strand": 1,
+            "refs": "MayoV_9_A",
+            "amplis": "MayoV_9_A"
+        },
+        "OYYV_1_B": {
+            "start": 12371,
+            "end": 12563,
+            "strand": 1,
+            "refs": "OYYV_1_B",
+            "amplis": "OYYV_1_B"
+        },
+        "OYYV_2_A": {
+            "start": 12564,
+            "end": 12910,
+            "strand": 1,
+            "refs": "OYYV_2_A",
+            "amplis": "OYYV_2_A"
+        },
+        "OYYV_3_A": {
+            "start": 12911,
+            "end": 13067,
+            "strand": 1,
+            "refs": "OYYV_3_A",
+            "amplis": "OYYV_3_A"
+        },
+        "OYYV_3_B": {
+            "start": 13068,
+            "end": 13427,
+            "strand": 1,
+            "refs": "OYYV_3_B",
+            "amplis": "OYYV_3_B"
+        },
+        "OYYV_5_A": {
+            "start": 13428,
+            "end": 13735,
+            "strand": 1,
+            "refs": "OYYV_5_A",
+            "amplis": "OYYV_5_A"
+        },
+        "OYYV_6_A": {
+            "start": 13736,
+            "end": 14002,
+            "strand": 1,
+            "refs": "OYYV_6_A",
+            "amplis": "OYYV_6_A"
+        },
+        "OYYV_6_B": {
+            "start": 14003,
+            "end": 14330,
+            "strand": 1,
+            "refs": "OYYV_6_B",
+            "amplis": "OYYV_6_B"
+        },
+        "OYYV_7_A": {
+            "start": 14331,
+            "end": 14704,
+            "strand": 1,
+            "refs": "OYYV_7_A",
+            "amplis": "OYYV_7_A"
+        },
+        "OYYV_8_A": {
+            "start": 14705,
+            "end": 14896,
+            "strand": 1,
+            "refs": "OYYV_8_A",
+            "amplis": "OYYV_8_A"
+        },
+        "OYYV_8_B": {
+            "start": 14897,
+            "end": 15222,
+            "strand": 1,
+            "refs": "OYYV_8_B",
+            "amplis": "OYYV_8_B"
+        },
+        "OYYV_9_B": {
+            "start": 15223,
+            "end": 15598,
+            "strand": 1,
+            "refs": "OYYV_9_B",
+            "amplis": "OYYV_9_B"
+        },
+        "SiBiV_1_A": {
+            "start": 15599,
+            "end": 15965,
+            "strand": 1,
+            "refs": "SiBiV_1_A",
+            "amplis": "SiBiV_1_A"
+        },
+        "SiBiV_2_B": {
+            "start": 15966,
+            "end": 16330,
+            "strand": 1,
+            "refs": "SiBiV_2_B",
+            "amplis": "SiBiV_2_B"
+        },
+        "SiBiV_3_A": {
+            "start": 16331,
+            "end": 16696,
+            "strand": 1,
+            "refs": "SiBiV_3_A",
+            "amplis": "SiBiV_3_A"
+        },
+        "SiBiV_4_B": {
+            "start": 16697,
+            "end": 17056,
+            "strand": 1,
+            "refs": "SiBiV_4_B",
+            "amplis": "SiBiV_4_B"
+        },
+        "SiBiV_5_A": {
+            "start": 17057,
+            "end": 17432,
+            "strand": 1,
+            "refs": "SiBiV_5_A",
+            "amplis": "SiBiV_5_A"
+        },
+        "ChpV_L_L1_A": {
+            "start": 17433,
+            "end": 17808,
+            "strand": 1,
+            "refs": "ChpV_L_L1_A",
+            "amplis": "ChpV_L_L1_A"
+        },
+        "ChpV_L_L2_B": {
+            "start": 17809,
+            "end": 18183,
+            "strand": 1,
+            "refs": "ChpV_L_L2_B",
+            "amplis": "ChpV_L_L2_B"
+        },
+        "ChpV_L_L3_A": {
+            "start": 18184,
+            "end": 18559,
+            "strand": 1,
+            "refs": "ChpV_L_L3_A",
+            "amplis": "ChpV_L_L3_A"
+        },
+        "ChpV_L_L4_B": {
+            "start": 18560,
+            "end": 18935,
+            "strand": 1,
+            "refs": "ChpV_L_L4_B",
+            "amplis": "ChpV_L_L4_B"
+        },
+        "ChpV_L_L5_A": {
+            "start": 18936,
+            "end": 19311,
+            "strand": 1,
+            "refs": "ChpV_L_L5_A",
+            "amplis": "ChpV_L_L5_A"
+        },
+        "ChpV_L_L6_B": {
+            "start": 19312,
+            "end": 19675,
+            "strand": 1,
+            "refs": "ChpV_L_L6_B",
+            "amplis": "ChpV_L_L6_B"
+        },
+        "ChpV_L_L7_A": {
+            "start": 19676,
+            "end": 20051,
+            "strand": 1,
+            "refs": "ChpV_L_L7_A",
+            "amplis": "ChpV_L_L7_A"
+        },
+        "GuanaV_L1_B": {
+            "start": 20052,
+            "end": 20409,
+            "strand": 1,
+            "refs": "GuanaV_L1_B",
+            "amplis": "GuanaV_L1_B"
+        },
+        "GuanaV_L2_A": {
+            "start": 20410,
+            "end": 20785,
+            "strand": 1,
+            "refs": "GuanaV_L2_A",
+            "amplis": "GuanaV_L2_A"
+        },
+        "GuanaV_L3_B": {
+            "start": 20786,
+            "end": 21160,
+            "strand": 1,
+            "refs": "GuanaV_L3_B",
+            "amplis": "GuanaV_L3_B"
+        },
+        "GuanaV_L4_A": {
+            "start": 21161,
+            "end": 21536,
+            "strand": 1,
+            "refs": "GuanaV_L4_A",
+            "amplis": "GuanaV_L4_A"
+        },
+        "GuanaV_L5_B": {
+            "start": 21537,
+            "end": 21912,
+            "strand": 1,
+            "refs": "GuanaV_L5_B",
+            "amplis": "GuanaV_L5_B"
+        },
+        "JuniV_L1_A": {
+            "start": 21913,
+            "end": 22139,
+            "strand": 1,
+            "refs": "JuniV_L1_A",
+            "amplis": "JuniV_L1_A"
+        },
+        "JuniV_L1_B": {
+            "start": 22140,
+            "end": 22429,
+            "strand": 1,
+            "refs": "JuniV_L1_B",
+            "amplis": "JuniV_L1_B"
+        },
+        "JuniV_L2_A": {
+            "start": 22430,
+            "end": 22805,
+            "strand": 1,
+            "refs": "JuniV_L2_A",
+            "amplis": "JuniV_L2_A"
+        },
+        "JuniV_L4_B": {
+            "start": 22806,
+            "end": 23092,
+            "strand": 1,
+            "refs": "JuniV_L4_B",
+            "amplis": "JuniV_L4_B"
+        },
+        "JuniV_L6_A": {
+            "start": 23093,
+            "end": 23442,
+            "strand": 1,
+            "refs": "JuniV_L6_A",
+            "amplis": "JuniV_L6_A"
+        },
+        "JuniV_L6_B": {
+            "start": 23443,
+            "end": 23815,
+            "strand": 1,
+            "refs": "JuniV_L6_B",
+            "amplis": "JuniV_L6_B"
+        },
+        "Lassa_10_A": {
+            "start": 23816,
+            "end": 24191,
+            "strand": 1,
+            "refs": "Lassa_10_A",
+            "amplis": "Lassa_10_A"
+        },
+        "Lassa_11_A": {
+            "start": 24192,
+            "end": 24553,
+            "strand": 1,
+            "refs": "Lassa_11_A",
+            "amplis": "Lassa_11_A"
+        },
+        "Lassa_12_B": {
+            "start": 24554,
+            "end": 24925,
+            "strand": 1,
+            "refs": "Lassa_12_B",
+            "amplis": "Lassa_12_B"
+        },
+        "Lassa_13_A": {
+            "start": 24926,
+            "end": 25279,
+            "strand": 1,
+            "refs": "Lassa_13_A",
+            "amplis": "Lassa_13_A"
+        },
+        "Lassa_14_B": {
+            "start": 25280,
+            "end": 25653,
+            "strand": 1,
+            "refs": "Lassa_14_B",
+            "amplis": "Lassa_14_B"
+        },
+        "Lassa_15_A": {
+            "start": 25654,
+            "end": 26029,
+            "strand": 1,
+            "refs": "Lassa_15_A",
+            "amplis": "Lassa_15_A"
+        },
+        "Lassa_16_B": {
+            "start": 26030,
+            "end": 26382,
+            "strand": 1,
+            "refs": "Lassa_16_B",
+            "amplis": "Lassa_16_B"
+        },
+        "Lassa_17_A": {
+            "start": 26383,
+            "end": 26757,
+            "strand": 1,
+            "refs": "Lassa_17_A",
+            "amplis": "Lassa_17_A"
+        },
+        "Lassa_18_B": {
+            "start": 26758,
+            "end": 27129,
+            "strand": 1,
+            "refs": "Lassa_18_B",
+            "amplis": "Lassa_18_B"
+        },
+        "Lassa_19_A": {
+            "start": 27130,
+            "end": 27503,
+            "strand": 1,
+            "refs": "Lassa_19_A",
+            "amplis": "Lassa_19_A"
+        },
+        "Lassa_1_B": {
+            "start": 27504,
+            "end": 27863,
+            "strand": 1,
+            "refs": "Lassa_1_B",
+            "amplis": "Lassa_1_B"
+        },
+        "Lassa_20_A": {
+            "start": 27864,
+            "end": 28224,
+            "strand": 1,
+            "refs": "Lassa_20_A",
+            "amplis": "Lassa_20_A"
+        },
+        "Lassa_21_B": {
+            "start": 28225,
+            "end": 28600,
+            "strand": 1,
+            "refs": "Lassa_21_B",
+            "amplis": "Lassa_21_B"
+        },
+        "Lassa_22_A": {
+            "start": 28601,
+            "end": 28976,
+            "strand": 1,
+            "refs": "Lassa_22_A",
+            "amplis": "Lassa_22_A"
+        },
+        "Lassa_23_B": {
+            "start": 28977,
+            "end": 29352,
+            "strand": 1,
+            "refs": "Lassa_23_B",
+            "amplis": "Lassa_23_B"
+        },
+        "Lassa_24_A": {
+            "start": 29353,
+            "end": 29728,
+            "strand": 1,
+            "refs": "Lassa_24_A",
+            "amplis": "Lassa_24_A"
+        },
+        "Lassa_25_B": {
+            "start": 29729,
+            "end": 30104,
+            "strand": 1,
+            "refs": "Lassa_25_B",
+            "amplis": "Lassa_25_B"
+        },
+        "Lassa_26_A": {
+            "start": 30105,
+            "end": 30479,
+            "strand": 1,
+            "refs": "Lassa_26_A",
+            "amplis": "Lassa_26_A"
+        },
+        "Lassa_27_B": {
+            "start": 30480,
+            "end": 30855,
+            "strand": 1,
+            "refs": "Lassa_27_B",
+            "amplis": "Lassa_27_B"
+        },
+        "Lassa_28_A": {
+            "start": 30856,
+            "end": 31231,
+            "strand": 1,
+            "refs": "Lassa_28_A",
+            "amplis": "Lassa_28_A"
+        },
+        "Lassa_29_A": {
+            "start": 31232,
+            "end": 31598,
+            "strand": 1,
+            "refs": "Lassa_29_A",
+            "amplis": "Lassa_29_A"
+        },
+        "Lassa_2_B": {
+            "start": 31599,
+            "end": 31947,
+            "strand": 1,
+            "refs": "Lassa_2_B",
+            "amplis": "Lassa_2_B"
+        },
+        "Lassa_30_A": {
+            "start": 31948,
+            "end": 32319,
+            "strand": 1,
+            "refs": "Lassa_30_A",
+            "amplis": "Lassa_30_A"
+        },
+        "Lassa_3_B": {
+            "start": 32320,
+            "end": 32657,
+            "strand": 1,
+            "refs": "Lassa_3_B",
+            "amplis": "Lassa_3_B"
+        },
+        "Lassa_4_B": {
+            "start": 32658,
+            "end": 33024,
+            "strand": 1,
+            "refs": "Lassa_4_B",
+            "amplis": "Lassa_4_B"
+        },
+        "Lassa5_A": {
+            "start": 33025,
+            "end": 33398,
+            "strand": 1,
+            "refs": "Lassa5_A",
+            "amplis": "Lassa5_A"
+        },
+        "Lassa_6_B": {
+            "start": 33399,
+            "end": 33774,
+            "strand": 1,
+            "refs": "Lassa_6_B",
+            "amplis": "Lassa_6_B"
+        },
+        "Lassa_7_A": {
+            "start": 33775,
+            "end": 34149,
+            "strand": 1,
+            "refs": "Lassa_7_A",
+            "amplis": "Lassa_7_A"
+        },
+        "Lassa_8_B": {
+            "start": 34150,
+            "end": 34525,
+            "strand": 1,
+            "refs": "Lassa_8_B",
+            "amplis": "Lassa_8_B"
+        },
+        "Lassa_9_A": {
+            "start": 34526,
+            "end": 34901,
+            "strand": 1,
+            "refs": "Lassa_9_A",
+            "amplis": "Lassa_9_A"
+        },
+        "LujoV_L1_A": {
+            "start": 34902,
+            "end": 35276,
+            "strand": 1,
+            "refs": "LujoV_L1_A",
+            "amplis": "LujoV_L1_A"
+        },
+        "LujoV_L2_B": {
+            "start": 35277,
+            "end": 35651,
+            "strand": 1,
+            "refs": "LujoV_L2_B",
+            "amplis": "LujoV_L2_B"
+        },
+        "LujoV_L3_A": {
+            "start": 35652,
+            "end": 36026,
+            "strand": 1,
+            "refs": "LujoV_L3_A",
+            "amplis": "LujoV_L3_A"
+        },
+        "LujoV_L4_B": {
+            "start": 36027,
+            "end": 36401,
+            "strand": 1,
+            "refs": "LujoV_L4_B",
+            "amplis": "LujoV_L4_B"
+        },
+        "LujoV_L5_A": {
+            "start": 36402,
+            "end": 36775,
+            "strand": 1,
+            "refs": "LujoV_L5_A",
+            "amplis": "LujoV_L5_A"
+        },
+        "LujoV_L6_B": {
+            "start": 36776,
+            "end": 37151,
+            "strand": 1,
+            "refs": "LujoV_L6_B",
+            "amplis": "LujoV_L6_B"
+        },
+        "LujoV_L7_A": {
+            "start": 37152,
+            "end": 37511,
+            "strand": 1,
+            "refs": "LujoV_L7_A",
+            "amplis": "LujoV_L7_A"
+        },
+        "MachV_L1_B": {
+            "start": 37512,
+            "end": 37869,
+            "strand": 1,
+            "refs": "MachV_L1_B",
+            "amplis": "MachV_L1_B"
+        },
+        "MachV_L2_A": {
+            "start": 37870,
+            "end": 38242,
+            "strand": 1,
+            "refs": "MachV_L2_A",
+            "amplis": "MachV_L2_A"
+        },
+        "MachV_L3_B": {
+            "start": 38243,
+            "end": 38618,
+            "strand": 1,
+            "refs": "MachV_L3_B",
+            "amplis": "MachV_L3_B"
+        },
+        "MachV_L4_A": {
+            "start": 38619,
+            "end": 38993,
+            "strand": 1,
+            "refs": "MachV_L4_A",
+            "amplis": "MachV_L4_A"
+        },
+        "MachV_L5_B": {
+            "start": 38994,
+            "end": 39369,
+            "strand": 1,
+            "refs": "MachV_L5_B",
+            "amplis": "MachV_L5_B"
+        },
+        "PichV_5L_A": {
+            "start": 39370,
+            "end": 39741,
+            "strand": 1,
+            "refs": "PichV_5L_A",
+            "amplis": "PichV_5L_A"
+        },
+        "PichV_L1_B": {
+            "start": 39742,
+            "end": 40115,
+            "strand": 1,
+            "refs": "PichV_L1_B",
+            "amplis": "PichV_L1_B"
+        },
+        "PichV_L2_A": {
+            "start": 40116,
+            "end": 40491,
+            "strand": 1,
+            "refs": "PichV_L2_A",
+            "amplis": "PichV_L2_A"
+        },
+        "PichV_L3_B": {
+            "start": 40492,
+            "end": 40867,
+            "strand": 1,
+            "refs": "PichV_L3_B",
+            "amplis": "PichV_L3_B"
+        },
+        "PichV_L4_A": {
+            "start": 40868,
+            "end": 41243,
+            "strand": 1,
+            "refs": "PichV_L4_A",
+            "amplis": "PichV_L4_A"
+        },
+        "PichV_L6_B": {
+            "start": 41244,
+            "end": 41604,
+            "strand": 1,
+            "refs": "PichV_L6_B",
+            "amplis": "PichV_L6_B"
+        },
+        "PichV_L7_A": {
+            "start": 41605,
+            "end": 41980,
+            "strand": 1,
+            "refs": "PichV_L7_A",
+            "amplis": "PichV_L7_A"
+        },
+        "PichV_L8_B": {
+            "start": 41981,
+            "end": 42356,
+            "strand": 1,
+            "refs": "PichV_L8_B",
+            "amplis": "PichV_L8_B"
+        },
+        "SabiaV_L1_B": {
+            "start": 42357,
+            "end": 42724,
+            "strand": 1,
+            "refs": "SabiaV_L1_B",
+            "amplis": "SabiaV_L1_B"
+        },
+        "SabiaV_L2_A": {
+            "start": 42725,
+            "end": 43076,
+            "strand": 1,
+            "refs": "SabiaV_L2_A",
+            "amplis": "SabiaV_L2_A"
+        },
+        "SabiaV_L3_B": {
+            "start": 43077,
+            "end": 43440,
+            "strand": 1,
+            "refs": "SabiaV_L3_B",
+            "amplis": "SabiaV_L3_B"
+        },
+        "SabiaV_L4_A": {
+            "start": 43441,
+            "end": 43816,
+            "strand": 1,
+            "refs": "SabiaV_L4_A",
+            "amplis": "SabiaV_L4_A"
+        },
+        "SabiaV_L5_B": {
+            "start": 43817,
+            "end": 44168,
+            "strand": 1,
+            "refs": "SabiaV_L5_B",
+            "amplis": "SabiaV_L5_B"
+        },
+        "OroV_L1_B": {
+            "start": 44169,
+            "end": 44445,
+            "strand": 1,
+            "refs": "OroV_L1_B",
+            "amplis": "OroV_L1_B"
+        },
+        "OroV_L2_A": {
+            "start": 44446,
+            "end": 44811,
+            "strand": 1,
+            "refs": "OroV_L2_A",
+            "amplis": "OroV_L2_A"
+        },
+        "OroV_L3_B": {
+            "start": 44812,
+            "end": 45152,
+            "strand": 1,
+            "refs": "OroV_L3_B",
+            "amplis": "OroV_L3_B"
+        },
+        "OroV_L4_A": {
+            "start": 45153,
+            "end": 45498,
+            "strand": 1,
+            "refs": "OroV_L4_A",
+            "amplis": "OroV_L4_A"
+        },
+        "LloV_10_B": {
+            "start": 45499,
+            "end": 45866,
+            "strand": 1,
+            "refs": "LloV_10_B",
+            "amplis": "LloV_10_B"
+        },
+        "LloV_1_B": {
+            "start": 45867,
+            "end": 46242,
+            "strand": 1,
+            "refs": "LloV_1_B",
+            "amplis": "LloV_1_B"
+        },
+        "LloV_2_A": {
+            "start": 46243,
+            "end": 46618,
+            "strand": 1,
+            "refs": "LloV_2_A",
+            "amplis": "LloV_2_A"
+        },
+        "LloV_3_B": {
+            "start": 46619,
+            "end": 46984,
+            "strand": 1,
+            "refs": "LloV_3_B",
+            "amplis": "LloV_3_B"
+        },
+        "LloV_4_A": {
+            "start": 46985,
+            "end": 47360,
+            "strand": 1,
+            "refs": "LloV_4_A",
+            "amplis": "LloV_4_A"
+        },
+        "LloV_5_B": {
+            "start": 47361,
+            "end": 47733,
+            "strand": 1,
+            "refs": "LloV_5_B",
+            "amplis": "LloV_5_B"
+        },
+        "LloV_6_A": {
+            "start": 47734,
+            "end": 48106,
+            "strand": 1,
+            "refs": "LloV_6_A",
+            "amplis": "LloV_6_A"
+        },
+        "LloV_7_A": {
+            "start": 48107,
+            "end": 48448,
+            "strand": 1,
+            "refs": "LloV_7_A",
+            "amplis": "LloV_7_A"
+        },
+        "LloV_7_B": {
+            "start": 48449,
+            "end": 48796,
+            "strand": 1,
+            "refs": "LloV_7_B",
+            "amplis": "LloV_7_B"
+        },
+        "LloV_8_B": {
+            "start": 48797,
+            "end": 49172,
+            "strand": 1,
+            "refs": "LloV_8_B",
+            "amplis": "LloV_8_B"
+        },
+        "LloV_9_A": {
+            "start": 49173,
+            "end": 49548,
+            "strand": 1,
+            "refs": "LloV_9_A",
+            "amplis": "LloV_9_A"
+        },
+        "HepD_1_A": {
+            "start": 49549,
+            "end": 49924,
+            "strand": 1,
+            "refs": "HepD_1_A",
+            "amplis": "HepD_1_A"
+        },
+        "HepD_2_B": {
+            "start": 49925,
+            "end": 50268,
+            "strand": 1,
+            "refs": "HepD_2_B",
+            "amplis": "HepD_2_B"
+        },
+        "BuEbV_10_A": {
+            "start": 50269,
+            "end": 50644,
+            "strand": 1,
+            "refs": "BuEbV_10_A",
+            "amplis": "BuEbV_10_A"
+        },
+        "BuEbV_10_B": {
+            "start": 50645,
+            "end": 50777,
+            "strand": 1,
+            "refs": "BuEbV_10_B",
+            "amplis": "BuEbV_10_B"
+        },
+        "BuEbV_1_A": {
+            "start": 50778,
+            "end": 51037,
+            "strand": 1,
+            "refs": "BuEbV_1_A",
+            "amplis": "BuEbV_1_A"
+        },
+        "BuEbV_2_A": {
+            "start": 51038,
+            "end": 51247,
+            "strand": 1,
+            "refs": "BuEbV_2_A",
+            "amplis": "BuEbV_2_A"
+        },
+        "BuEbV_2_B": {
+            "start": 51248,
+            "end": 51614,
+            "strand": 1,
+            "refs": "BuEbV_2_B",
+            "amplis": "BuEbV_2_B"
+        },
+        "BuEbV_3_B": {
+            "start": 51615,
+            "end": 51989,
+            "strand": 1,
+            "refs": "BuEbV_3_B",
+            "amplis": "BuEbV_3_B"
+        },
+        "BuEbV_4_A": {
+            "start": 51990,
+            "end": 52341,
+            "strand": 1,
+            "refs": "BuEbV_4_A",
+            "amplis": "BuEbV_4_A"
+        },
+        "BuEbV_4_B": {
+            "start": 52342,
+            "end": 52611,
+            "strand": 1,
+            "refs": "BuEbV_4_B",
+            "amplis": "BuEbV_4_B"
+        },
+        "BuEbV_5_A": {
+            "start": 52612,
+            "end": 52986,
+            "strand": 1,
+            "refs": "BuEbV_5_A",
+            "amplis": "BuEbV_5_A"
+        },
+        "BuEbV_6_A": {
+            "start": 52987,
+            "end": 53362,
+            "strand": 1,
+            "refs": "BuEbV_6_A",
+            "amplis": "BuEbV_6_A"
+        },
+        "BuEbV_6_B": {
+            "start": 53363,
+            "end": 53653,
+            "strand": 1,
+            "refs": "BuEbV_6_B",
+            "amplis": "BuEbV_6_B"
+        },
+        "BuEbV_7_A": {
+            "start": 53654,
+            "end": 54025,
+            "strand": 1,
+            "refs": "BuEbV_7_A",
+            "amplis": "BuEbV_7_A"
+        },
+        "BuEbV_9_B": {
+            "start": 54026,
+            "end": 54401,
+            "strand": 1,
+            "refs": "BuEbV_9_B",
+            "amplis": "BuEbV_9_B"
+        },
+        "ReEbV_10_A": {
+            "start": 54402,
+            "end": 54762,
+            "strand": 1,
+            "refs": "ReEbV_10_A",
+            "amplis": "ReEbV_10_A"
+        },
+        "ReEbV_1_B": {
+            "start": 54763,
+            "end": 55094,
+            "strand": 1,
+            "refs": "ReEbV_1_B",
+            "amplis": "ReEbV_1_B"
+        },
+        "ReEbV_2_A": {
+            "start": 55095,
+            "end": 55399,
+            "strand": 1,
+            "refs": "ReEbV_2_A",
+            "amplis": "ReEbV_2_A"
+        },
+        "ReEbV_2_B": {
+            "start": 55400,
+            "end": 55708,
+            "strand": 1,
+            "refs": "ReEbV_2_B",
+            "amplis": "ReEbV_2_B"
+        },
+        "ReEbV_3_A": {
+            "start": 55709,
+            "end": 56070,
+            "strand": 1,
+            "refs": "ReEbV_3_A",
+            "amplis": "ReEbV_3_A"
+        },
+        "ReEbV_4_B": {
+            "start": 56071,
+            "end": 56436,
+            "strand": 1,
+            "refs": "ReEbV_4_B",
+            "amplis": "ReEbV_4_B"
+        },
+        "ReEbV_5_A": {
+            "start": 56437,
+            "end": 56809,
+            "strand": 1,
+            "refs": "ReEbV_5_A",
+            "amplis": "ReEbV_5_A"
+        },
+        "ReEbV_6_A": {
+            "start": 56810,
+            "end": 57022,
+            "strand": 1,
+            "refs": "ReEbV_6_A",
+            "amplis": "ReEbV_6_A"
+        },
+        "ReEbV_6_B": {
+            "start": 57023,
+            "end": 57334,
+            "strand": 1,
+            "refs": "ReEbV_6_B",
+            "amplis": "ReEbV_6_B"
+        },
+        "ReEbV_7_B": {
+            "start": 57335,
+            "end": 57710,
+            "strand": 1,
+            "refs": "ReEbV_7_B",
+            "amplis": "ReEbV_7_B"
+        },
+        "ReEbV_8_A": {
+            "start": 57711,
+            "end": 58086,
+            "strand": 1,
+            "refs": "ReEbV_8_A",
+            "amplis": "ReEbV_8_A"
+        },
+        "ReEbV_9_B": {
+            "start": 58087,
+            "end": 58400,
+            "strand": 1,
+            "refs": "ReEbV_9_B",
+            "amplis": "ReEbV_9_B"
+        },
+        "SuEbV_10_A": {
+            "start": 58401,
+            "end": 58759,
+            "strand": 1,
+            "refs": "SuEbV_10_A",
+            "amplis": "SuEbV_10_A"
+        },
+        "SuEbV_10_B": {
+            "start": 58760,
+            "end": 58977,
+            "strand": 1,
+            "refs": "SuEbV_10_B",
+            "amplis": "SuEbV_10_B"
+        },
+        "SuEbV_1_B": {
+            "start": 58978,
+            "end": 59144,
+            "strand": 1,
+            "refs": "SuEbV_1_B",
+            "amplis": "SuEbV_1_B"
+        },
+        "SuEbV_3_A": {
+            "start": 59145,
+            "end": 59328,
+            "strand": 1,
+            "refs": "SuEbV_3_A",
+            "amplis": "SuEbV_3_A"
+        },
+        "SuEbV_7_B": {
+            "start": 59329,
+            "end": 59650,
+            "strand": 1,
+            "refs": "SuEbV_7_B",
+            "amplis": "SuEbV_7_B"
+        },
+        "TFEbV_10_B": {
+            "start": 59651,
+            "end": 60019,
+            "strand": 1,
+            "refs": "TFEbV_10_B",
+            "amplis": "TFEbV_10_B"
+        },
+        "TFEbV_1_A": {
+            "start": 60020,
+            "end": 60373,
+            "strand": 1,
+            "refs": "TFEbV_1_A",
+            "amplis": "TFEbV_1_A"
+        },
+        "TFEbV_2_B": {
+            "start": 60374,
+            "end": 60749,
+            "strand": 1,
+            "refs": "TFEbV_2_B",
+            "amplis": "TFEbV_2_B"
+        },
+        "TFEbV_3_A": {
+            "start": 60750,
+            "end": 61125,
+            "strand": 1,
+            "refs": "TFEbV_3_A",
+            "amplis": "TFEbV_3_A"
+        },
+        "TFEbV_4_B": {
+            "start": 61126,
+            "end": 61501,
+            "strand": 1,
+            "refs": "TFEbV_4_B",
+            "amplis": "TFEbV_4_B"
+        },
+        "TFEbV_5_A": {
+            "start": 61502,
+            "end": 61877,
+            "strand": 1,
+            "refs": "TFEbV_5_A",
+            "amplis": "TFEbV_5_A"
+        },
+        "TFEbV_6_B": {
+            "start": 61878,
+            "end": 62225,
+            "strand": 1,
+            "refs": "TFEbV_6_B",
+            "amplis": "TFEbV_6_B"
+        },
+        "TFEbV_7_A": {
+            "start": 62226,
+            "end": 62600,
+            "strand": 1,
+            "refs": "TFEbV_7_A",
+            "amplis": "TFEbV_7_A"
+        },
+        "TFEbV_8_B": {
+            "start": 62601,
+            "end": 62955,
+            "strand": 1,
+            "refs": "TFEbV_8_B",
+            "amplis": "TFEbV_8_B"
+        },
+        "TFEbV_9_A": {
+            "start": 62956,
+            "end": 63330,
+            "strand": 1,
+            "refs": "TFEbV_9_A",
+            "amplis": "TFEbV_9_A"
+        },
+        "ZaiV_3_A": {
+            "start": 63331,
+            "end": 63608,
+            "strand": 1,
+            "refs": "ZaiV_3_A",
+            "amplis": "ZaiV_3_A"
+        },
+        "ZaiV_3_B": {
+            "start": 63609,
+            "end": 63932,
+            "strand": 1,
+            "refs": "ZaiV_3_B",
+            "amplis": "ZaiV_3_B"
+        },
+        "ZaiV_4_A": {
+            "start": 63933,
+            "end": 64186,
+            "strand": 1,
+            "refs": "ZaiV_4_A",
+            "amplis": "ZaiV_4_A"
+        },
+        "ZaiV_5_B": {
+            "start": 64187,
+            "end": 64539,
+            "strand": 1,
+            "refs": "ZaiV_5_B",
+            "amplis": "ZaiV_5_B"
+        },
+        "ZaiV_6_A": {
+            "start": 64540,
+            "end": 64905,
+            "strand": 1,
+            "refs": "ZaiV_6_A",
+            "amplis": "ZaiV_6_A"
+        },
+        "ZaiV_6_B": {
+            "start": 64906,
+            "end": 65118,
+            "strand": 1,
+            "refs": "ZaiV_6_B",
+            "amplis": "ZaiV_6_B"
+        },
+        "DV1_10_B": {
+            "start": 65119,
+            "end": 65494,
+            "strand": 1,
+            "refs": "DV1_10_B",
+            "amplis": "DV1_10_B"
+        },
+        "DV1_11_A": {
+            "start": 65495,
+            "end": 65837,
+            "strand": 1,
+            "refs": "DV1_11_A",
+            "amplis": "DV1_11_A"
+        },
+        "DV1_12_B": {
+            "start": 65838,
+            "end": 66143,
+            "strand": 1,
+            "refs": "DV1_12_B",
+            "amplis": "DV1_12_B"
+        },
+        "DV1_13_A": {
+            "start": 66144,
+            "end": 66291,
+            "strand": 1,
+            "refs": "DV1_13_A",
+            "amplis": "DV1_13_A"
+        },
+        "DV1_13_B": {
+            "start": 66292,
+            "end": 66646,
+            "strand": 1,
+            "refs": "DV1_13_B",
+            "amplis": "DV1_13_B"
+        },
+        "DV1_14_A": {
+            "start": 66647,
+            "end": 66838,
+            "strand": 1,
+            "refs": "DV1_14_A",
+            "amplis": "DV1_14_A"
+        },
+        "DV1_15_A": {
+            "start": 66839,
+            "end": 66997,
+            "strand": 1,
+            "refs": "DV1_15_A",
+            "amplis": "DV1_15_A"
+        },
+        "DV1_15_B": {
+            "start": 66998,
+            "end": 67320,
+            "strand": 1,
+            "refs": "DV1_15_B",
+            "amplis": "DV1_15_B"
+        },
+        "DV1_16_B": {
+            "start": 67321,
+            "end": 67662,
+            "strand": 1,
+            "refs": "DV1_16_B",
+            "amplis": "DV1_16_B"
+        },
+        "DV1_17_A": {
+            "start": 67663,
+            "end": 67802,
+            "strand": 1,
+            "refs": "DV1_17_A",
+            "amplis": "DV1_17_A"
+        },
+        "DV1_18_B": {
+            "start": 67803,
+            "end": 68178,
+            "strand": 1,
+            "refs": "DV1_18_B",
+            "amplis": "DV1_18_B"
+        },
+        "DV1_19_A": {
+            "start": 68179,
+            "end": 68554,
+            "strand": 1,
+            "refs": "DV1_19_A",
+            "amplis": "DV1_19_A"
+        },
+        "DV1_1_A": {
+            "start": 68555,
+            "end": 68853,
+            "strand": 1,
+            "refs": "DV1_1_A",
+            "amplis": "DV1_1_A"
+        },
+        "DV1_20_A": {
+            "start": 68854,
+            "end": 69229,
+            "strand": 1,
+            "refs": "DV1_20_A",
+            "amplis": "DV1_20_A"
+        },
+        "DV1_2_B": {
+            "start": 69230,
+            "end": 69587,
+            "strand": 1,
+            "refs": "DV1_2_B",
+            "amplis": "DV1_2_B"
+        },
+        "DV1_3_B": {
+            "start": 69588,
+            "end": 69963,
+            "strand": 1,
+            "refs": "DV1_3_B",
+            "amplis": "DV1_3_B"
+        },
+        "DV1_4_A": {
+            "start": 69964,
+            "end": 70299,
+            "strand": 1,
+            "refs": "DV1_4_A",
+            "amplis": "DV1_4_A"
+        },
+        "DV1_4_B": {
+            "start": 70300,
+            "end": 70552,
+            "strand": 1,
+            "refs": "DV1_4_B",
+            "amplis": "DV1_4_B"
+        },
+        "DV1_5_A": {
+            "start": 70553,
+            "end": 70927,
+            "strand": 1,
+            "refs": "DV1_5_A",
+            "amplis": "DV1_5_A"
+        },
+        "DV1_6_A": {
+            "start": 70928,
+            "end": 71114,
+            "strand": 1,
+            "refs": "DV1_6_A",
+            "amplis": "DV1_6_A"
+        },
+        "DV1_6_B": {
+            "start": 71115,
+            "end": 71474,
+            "strand": 1,
+            "refs": "DV1_6_B",
+            "amplis": "DV1_6_B"
+        },
+        "DV1_7_B": {
+            "start": 71475,
+            "end": 71848,
+            "strand": 1,
+            "refs": "DV1_7_B",
+            "amplis": "DV1_7_B"
+        },
+        "DV1_8_A": {
+            "start": 71849,
+            "end": 72189,
+            "strand": 1,
+            "refs": "DV1_8_A",
+            "amplis": "DV1_8_A"
+        },
+        "DV1_9_B": {
+            "start": 72190,
+            "end": 72544,
+            "strand": 1,
+            "refs": "DV1_9_B",
+            "amplis": "DV1_9_B"
+        },
+        "DV2_10_B": {
+            "start": 72545,
+            "end": 72853,
+            "strand": 1,
+            "refs": "DV2_10_B",
+            "amplis": "DV2_10_B"
+        },
+        "DV2_11_A": {
+            "start": 72854,
+            "end": 73163,
+            "strand": 1,
+            "refs": "DV2_11_A",
+            "amplis": "DV2_11_A"
+        },
+        "DV2_12_B": {
+            "start": 73164,
+            "end": 73514,
+            "strand": 1,
+            "refs": "DV2_12_B",
+            "amplis": "DV2_12_B"
+        },
+        "DV2_13_A": {
+            "start": 73515,
+            "end": 73884,
+            "strand": 1,
+            "refs": "DV2_13_A",
+            "amplis": "DV2_13_A"
+        },
+        "DV2_13_B": {
+            "start": 73885,
+            "end": 74100,
+            "strand": 1,
+            "refs": "DV2_13_B",
+            "amplis": "DV2_13_B"
+        },
+        "DV2_14_A": {
+            "start": 74101,
+            "end": 74459,
+            "strand": 1,
+            "refs": "DV2_14_A",
+            "amplis": "DV2_14_A"
+        },
+        "DV2_15_A": {
+            "start": 74460,
+            "end": 74727,
+            "strand": 1,
+            "refs": "DV2_15_A",
+            "amplis": "DV2_15_A"
+        },
+        "DV2_15_B": {
+            "start": 74728,
+            "end": 75081,
+            "strand": 1,
+            "refs": "DV2_15_B",
+            "amplis": "DV2_15_B"
+        },
+        "DV2_16_B": {
+            "start": 75082,
+            "end": 75376,
+            "strand": 1,
+            "refs": "DV2_16_B",
+            "amplis": "DV2_16_B"
+        },
+        "DV2_17_A": {
+            "start": 75377,
+            "end": 75737,
+            "strand": 1,
+            "refs": "DV2_17_A",
+            "amplis": "DV2_17_A"
+        },
+        "DV2_18_A": {
+            "start": 75738,
+            "end": 76106,
+            "strand": 1,
+            "refs": "DV2_18_A",
+            "amplis": "DV2_18_A"
+        },
+        "DV2_19_B": {
+            "start": 76107,
+            "end": 76482,
+            "strand": 1,
+            "refs": "DV2_19_B",
+            "amplis": "DV2_19_B"
+        },
+        "DV2_1_A": {
+            "start": 76483,
+            "end": 76657,
+            "strand": 1,
+            "refs": "DV2_1_A",
+            "amplis": "DV2_1_A"
+        },
+        "DV2_20_B": {
+            "start": 76658,
+            "end": 77033,
+            "strand": 1,
+            "refs": "DV2_20_B",
+            "amplis": "DV2_20_B"
+        },
+        "DV2_2_A": {
+            "start": 77034,
+            "end": 77408,
+            "strand": 1,
+            "refs": "DV2_2_A",
+            "amplis": "DV2_2_A"
+        },
+        "DV2_4_A": {
+            "start": 77409,
+            "end": 77726,
+            "strand": 1,
+            "refs": "DV2_4_A",
+            "amplis": "DV2_4_A"
+        },
+        "DV2_4_B": {
+            "start": 77727,
+            "end": 78003,
+            "strand": 1,
+            "refs": "DV2_4_B",
+            "amplis": "DV2_4_B"
+        },
+        "DV2_5_A": {
+            "start": 78004,
+            "end": 78379,
+            "strand": 1,
+            "refs": "DV2_5_A",
+            "amplis": "DV2_5_A"
+        },
+        "DV2_6_B": {
+            "start": 78380,
+            "end": 78755,
+            "strand": 1,
+            "refs": "DV2_6_B",
+            "amplis": "DV2_6_B"
+        },
+        "DV2_7_A": {
+            "start": 78756,
+            "end": 79126,
+            "strand": 1,
+            "refs": "DV2_7_A",
+            "amplis": "DV2_7_A"
+        },
+        "DV2_8_A": {
+            "start": 79127,
+            "end": 79367,
+            "strand": 1,
+            "refs": "DV2_8_A",
+            "amplis": "DV2_8_A"
+        },
+        "DV2_8_B": {
+            "start": 79368,
+            "end": 79669,
+            "strand": 1,
+            "refs": "DV2_8_B",
+            "amplis": "DV2_8_B"
+        },
+        "DV2_9_B": {
+            "start": 79670,
+            "end": 80044,
+            "strand": 1,
+            "refs": "DV2_9_B",
+            "amplis": "DV2_9_B"
+        },
+        "DV3_10_A": {
+            "start": 80045,
+            "end": 80335,
+            "strand": 1,
+            "refs": "DV3_10_A",
+            "amplis": "DV3_10_A"
+        },
+        "DV3_11_B": {
+            "start": 80336,
+            "end": 80711,
+            "strand": 1,
+            "refs": "DV3_11_B",
+            "amplis": "DV3_11_B"
+        },
+        "DV3_12_A": {
+            "start": 80712,
+            "end": 81074,
+            "strand": 1,
+            "refs": "DV3_12_A",
+            "amplis": "DV3_12_A"
+        },
+        "DV3_13_A": {
+            "start": 81075,
+            "end": 81333,
+            "strand": 1,
+            "refs": "DV3_13_A",
+            "amplis": "DV3_13_A"
+        },
+        "DV3_13_B": {
+            "start": 81334,
+            "end": 81666,
+            "strand": 1,
+            "refs": "DV3_13_B",
+            "amplis": "DV3_13_B"
+        },
+        "DV3_1_A": {
+            "start": 81667,
+            "end": 81967,
+            "strand": 1,
+            "refs": "DV3_1_A",
+            "amplis": "DV3_1_A"
+        },
+        "DV3_1_B": {
+            "start": 81968,
+            "end": 82141,
+            "strand": 1,
+            "refs": "DV3_1_B",
+            "amplis": "DV3_1_B"
+        },
+        "DV3_2_A": {
+            "start": 82142,
+            "end": 82516,
+            "strand": 1,
+            "refs": "DV3_2_A",
+            "amplis": "DV3_2_A"
+        },
+        "DV3_3_B": {
+            "start": 82517,
+            "end": 82892,
+            "strand": 1,
+            "refs": "DV3_3_B",
+            "amplis": "DV3_3_B"
+        },
+        "DV3_4_A": {
+            "start": 82893,
+            "end": 83268,
+            "strand": 1,
+            "refs": "DV3_4_A",
+            "amplis": "DV3_4_A"
+        },
+        "DV3_5_A": {
+            "start": 83269,
+            "end": 83586,
+            "strand": 1,
+            "refs": "DV3_5_A",
+            "amplis": "DV3_5_A"
+        },
+        "DV3_5_B": {
+            "start": 83587,
+            "end": 83953,
+            "strand": 1,
+            "refs": "DV3_5_B",
+            "amplis": "DV3_5_B"
+        },
+        "DV3_6_B": {
+            "start": 83954,
+            "end": 84326,
+            "strand": 1,
+            "refs": "DV3_6_B",
+            "amplis": "DV3_6_B"
+        },
+        "DV3_7_A": {
+            "start": 84327,
+            "end": 84693,
+            "strand": 1,
+            "refs": "DV3_7_A",
+            "amplis": "DV3_7_A"
+        },
+        "DV3_7_B": {
+            "start": 84694,
+            "end": 84830,
+            "strand": 1,
+            "refs": "DV3_7_B",
+            "amplis": "DV3_7_B"
+        },
+        "DV3_8_A": {
+            "start": 84831,
+            "end": 85168,
+            "strand": 1,
+            "refs": "DV3_8_A",
+            "amplis": "DV3_8_A"
+        },
+        "DV3_9_A": {
+            "start": 85169,
+            "end": 85484,
+            "strand": 1,
+            "refs": "DV3_9_A",
+            "amplis": "DV3_9_A"
+        },
+        "DV3_9_B": {
+            "start": 85485,
+            "end": 85813,
+            "strand": 1,
+            "refs": "DV3_9_B",
+            "amplis": "DV3_9_B"
+        },
+        "DV4_12_A": {
+            "start": 85814,
+            "end": 86189,
+            "strand": 1,
+            "refs": "DV4_12_A",
+            "amplis": "DV4_12_A"
+        },
+        "DV4_13_B": {
+            "start": 86190,
+            "end": 86564,
+            "strand": 1,
+            "refs": "DV4_13_B",
+            "amplis": "DV4_13_B"
+        },
+        "DV4_14_A": {
+            "start": 86565,
+            "end": 86939,
+            "strand": 1,
+            "refs": "DV4_14_A",
+            "amplis": "DV4_14_A"
+        },
+        "DV4_15_B": {
+            "start": 86940,
+            "end": 87249,
+            "strand": 1,
+            "refs": "DV4_15_B",
+            "amplis": "DV4_15_B"
+        },
+        "DV4_1_B": {
+            "start": 87250,
+            "end": 87574,
+            "strand": 1,
+            "refs": "DV4_1_B",
+            "amplis": "DV4_1_B"
+        },
+        "DV4_2_A": {
+            "start": 87575,
+            "end": 87925,
+            "strand": 1,
+            "refs": "DV4_2_A",
+            "amplis": "DV4_2_A"
+        },
+        "DV4_2_B": {
+            "start": 87926,
+            "end": 88246,
+            "strand": 1,
+            "refs": "DV4_2_B",
+            "amplis": "DV4_2_B"
+        },
+        "DV4_3_A": {
+            "start": 88247,
+            "end": 88593,
+            "strand": 1,
+            "refs": "DV4_3_A",
+            "amplis": "DV4_3_A"
+        },
+        "DV4_4_A": {
+            "start": 88594,
+            "end": 88958,
+            "strand": 1,
+            "refs": "DV4_4_A",
+            "amplis": "DV4_4_A"
+        },
+        "DV4_5_A": {
+            "start": 88959,
+            "end": 89249,
+            "strand": 1,
+            "refs": "DV4_5_A",
+            "amplis": "DV4_5_A"
+        },
+        "DV4_5_B": {
+            "start": 89250,
+            "end": 89625,
+            "strand": 1,
+            "refs": "DV4_5_B",
+            "amplis": "DV4_5_B"
+        },
+        "DV4_6_B": {
+            "start": 89626,
+            "end": 89999,
+            "strand": 1,
+            "refs": "DV4_6_B",
+            "amplis": "DV4_6_B"
+        },
+        "DV4_7_A": {
+            "start": 90000,
+            "end": 90352,
+            "strand": 1,
+            "refs": "DV4_7_A",
+            "amplis": "DV4_7_A"
+        },
+        "DV4_7_B": {
+            "start": 90353,
+            "end": 90599,
+            "strand": 1,
+            "refs": "DV4_7_B",
+            "amplis": "DV4_7_B"
+        },
+        "DV4_8_A": {
+            "start": 90600,
+            "end": 90967,
+            "strand": 1,
+            "refs": "DV4_8_A",
+            "amplis": "DV4_8_A"
+        },
+        "DV4_9_B": {
+            "start": 90968,
+            "end": 91343,
+            "strand": 1,
+            "refs": "DV4_9_B",
+            "amplis": "DV4_9_B"
+        },
+        "KFV_1_A": {
+            "start": 91344,
+            "end": 91719,
+            "strand": 1,
+            "refs": "KFV_1_A",
+            "amplis": "KFV_1_A"
+        },
+        "KFV_2_B": {
+            "start": 91720,
+            "end": 92095,
+            "strand": 1,
+            "refs": "KFV_2_B",
+            "amplis": "KFV_2_B"
+        },
+        "KFV_3_A": {
+            "start": 92096,
+            "end": 92469,
+            "strand": 1,
+            "refs": "KFV_3_A",
+            "amplis": "KFV_3_A"
+        },
+        "OHF_1_A": {
+            "start": 92470,
+            "end": 92769,
+            "strand": 1,
+            "refs": "OHF_1_A",
+            "amplis": "OHF_1_A"
+        },
+        "OHF_2_B": {
+            "start": 92770,
+            "end": 93144,
+            "strand": 1,
+            "refs": "OHF_2_B",
+            "amplis": "OHF_2_B"
+        },
+        "OHF_3_A": {
+            "start": 93145,
+            "end": 93485,
+            "strand": 1,
+            "refs": "OHF_3_A",
+            "amplis": "OHF_3_A"
+        },
+        "OHF_3_B": {
+            "start": 93486,
+            "end": 93791,
+            "strand": 1,
+            "refs": "OHF_3_B",
+            "amplis": "OHF_3_B"
+        },
+        "OHF_4_A": {
+            "start": 93792,
+            "end": 94165,
+            "strand": 1,
+            "refs": "OHF_4_A",
+            "amplis": "OHF_4_A"
+        },
+        "OHF_5_B": {
+            "start": 94166,
+            "end": 94541,
+            "strand": 1,
+            "refs": "OHF_5_B",
+            "amplis": "OHF_5_B"
+        },
+        "OHF_6_A": {
+            "start": 94542,
+            "end": 94903,
+            "strand": 1,
+            "refs": "OHF_6_A",
+            "amplis": "OHF_6_A"
+        },
+        "WNV_10_B": {
+            "start": 94904,
+            "end": 95279,
+            "strand": 1,
+            "refs": "WNV_10_B",
+            "amplis": "WNV_10_B"
+        },
+        "WNV_11_A": {
+            "start": 95280,
+            "end": 95655,
+            "strand": 1,
+            "refs": "WNV_11_A",
+            "amplis": "WNV_11_A"
+        },
+        "WNV_12_B": {
+            "start": 95656,
+            "end": 96011,
+            "strand": 1,
+            "refs": "WNV_12_B",
+            "amplis": "WNV_12_B"
+        },
+        "WNV_13_A": {
+            "start": 96012,
+            "end": 96387,
+            "strand": 1,
+            "refs": "WNV_13_A",
+            "amplis": "WNV_13_A"
+        },
+        "WNV_14_B": {
+            "start": 96388,
+            "end": 96763,
+            "strand": 1,
+            "refs": "WNV_14_B",
+            "amplis": "WNV_14_B"
+        },
+        "WNV_15_A": {
+            "start": 96764,
+            "end": 97130,
+            "strand": 1,
+            "refs": "WNV_15_A",
+            "amplis": "WNV_15_A"
+        },
+        "WNV_18_A": {
+            "start": 97131,
+            "end": 97465,
+            "strand": 1,
+            "refs": "WNV_18_A",
+            "amplis": "WNV_18_A"
+        },
+        "WNV_19_B": {
+            "start": 97466,
+            "end": 97839,
+            "strand": 1,
+            "refs": "WNV_19_B",
+            "amplis": "WNV_19_B"
+        },
+        "WNV_1_A": {
+            "start": 97840,
+            "end": 98166,
+            "strand": 1,
+            "refs": "WNV_1_A",
+            "amplis": "WNV_1_A"
+        },
+        "WNV_20_B": {
+            "start": 98167,
+            "end": 98542,
+            "strand": 1,
+            "refs": "WNV_20_B",
+            "amplis": "WNV_20_B"
+        },
+        "WNV_2_A": {
+            "start": 98543,
+            "end": 98838,
+            "strand": 1,
+            "refs": "WNV_2_A",
+            "amplis": "WNV_2_A"
+        },
+        "WNV_4_A": {
+            "start": 98839,
+            "end": 99210,
+            "strand": 1,
+            "refs": "WNV_4_A",
+            "amplis": "WNV_4_A"
+        },
+        "WNV_5_A": {
+            "start": 99211,
+            "end": 99586,
+            "strand": 1,
+            "refs": "WNV_5_A",
+            "amplis": "WNV_5_A"
+        },
+        "WNV_6_B": {
+            "start": 99587,
+            "end": 99949,
+            "strand": 1,
+            "refs": "WNV_6_B",
+            "amplis": "WNV_6_B"
+        },
+        "YF_10_B": {
+            "start": 99950,
+            "end": 100317,
+            "strand": 1,
+            "refs": "YF_10_B",
+            "amplis": "YF_10_B"
+        },
+        "YF_11_A": {
+            "start": 100318,
+            "end": 100672,
+            "strand": 1,
+            "refs": "YF_11_A",
+            "amplis": "YF_11_A"
+        },
+        "YF_12_A": {
+            "start": 100673,
+            "end": 100914,
+            "strand": 1,
+            "refs": "YF_12_A",
+            "amplis": "YF_12_A"
+        },
+        "YF_12_B": {
+            "start": 100915,
+            "end": 101256,
+            "strand": 1,
+            "refs": "YF_12_B",
+            "amplis": "YF_12_B"
+        },
+        "YF_13_B": {
+            "start": 101257,
+            "end": 101621,
+            "strand": 1,
+            "refs": "YF_13_B",
+            "amplis": "YF_13_B"
+        },
+        "YF_14_A": {
+            "start": 101622,
+            "end": 101970,
+            "strand": 1,
+            "refs": "YF_14_A",
+            "amplis": "YF_14_A"
+        },
+        "YF_15_B": {
+            "start": 101971,
+            "end": 102304,
+            "strand": 1,
+            "refs": "YF_15_B",
+            "amplis": "YF_15_B"
+        },
+        "YF_16_A": {
+            "start": 102305,
+            "end": 102662,
+            "strand": 1,
+            "refs": "YF_16_A",
+            "amplis": "YF_16_A"
+        },
+        "YF_1_A": {
+            "start": 102663,
+            "end": 103027,
+            "strand": 1,
+            "refs": "YF_1_A",
+            "amplis": "YF_1_A"
+        },
+        "YF_2_B": {
+            "start": 103028,
+            "end": 103392,
+            "strand": 1,
+            "refs": "YF_2_B",
+            "amplis": "YF_2_B"
+        },
+        "YF_3_A": {
+            "start": 103393,
+            "end": 103768,
+            "strand": 1,
+            "refs": "YF_3_A",
+            "amplis": "YF_3_A"
+        },
+        "YF_4_B": {
+            "start": 103769,
+            "end": 104144,
+            "strand": 1,
+            "refs": "YF_4_B",
+            "amplis": "YF_4_B"
+        },
+        "YF_5_A": {
+            "start": 104145,
+            "end": 104510,
+            "strand": 1,
+            "refs": "YF_5_A",
+            "amplis": "YF_5_A"
+        },
+        "YF_6_B": {
+            "start": 104511,
+            "end": 104880,
+            "strand": 1,
+            "refs": "YF_6_B",
+            "amplis": "YF_6_B"
+        },
+        "YF_7_A": {
+            "start": 104881,
+            "end": 105255,
+            "strand": 1,
+            "refs": "YF_7_A",
+            "amplis": "YF_7_A"
+        },
+        "YF_8_B": {
+            "start": 105256,
+            "end": 105631,
+            "strand": 1,
+            "refs": "YF_8_B",
+            "amplis": "YF_8_B"
+        },
+        "YF_9_A": {
+            "start": 105632,
+            "end": 106006,
+            "strand": 1,
+            "refs": "YF_9_A",
+            "amplis": "YF_9_A"
+        },
+        "DoBeV_L1_A": {
+            "start": 106007,
+            "end": 106377,
+            "strand": 1,
+            "refs": "DoBeV_L1_A",
+            "amplis": "DoBeV_L1_A"
+        },
+        "DoBeV_L2_B": {
+            "start": 106378,
+            "end": 106747,
+            "strand": 1,
+            "refs": "DoBeV_L2_B",
+            "amplis": "DoBeV_L2_B"
+        },
+        "DoBeV_L3_A": {
+            "start": 106748,
+            "end": 107118,
+            "strand": 1,
+            "refs": "DoBeV_L3_A",
+            "amplis": "DoBeV_L3_A"
+        },
+        "DoBeV_L4_B": {
+            "start": 107119,
+            "end": 107492,
+            "strand": 1,
+            "refs": "DoBeV_L4_B",
+            "amplis": "DoBeV_L4_B"
+        },
+        "DoBeV_L5_A": {
+            "start": 107493,
+            "end": 107855,
+            "strand": 1,
+            "refs": "DoBeV_L5_A",
+            "amplis": "DoBeV_L5_A"
+        },
+        "HntV_L1_A": {
+            "start": 107856,
+            "end": 108225,
+            "strand": 1,
+            "refs": "HntV_L1_A",
+            "amplis": "HntV_L1_A"
+        },
+        "HntV_L2_B": {
+            "start": 108226,
+            "end": 108591,
+            "strand": 1,
+            "refs": "HntV_L2_B",
+            "amplis": "HntV_L2_B"
+        },
+        "HntV_L3_A": {
+            "start": 108592,
+            "end": 108966,
+            "strand": 1,
+            "refs": "HntV_L3_A",
+            "amplis": "HntV_L3_A"
+        },
+        "HntV_L4_B": {
+            "start": 108967,
+            "end": 109342,
+            "strand": 1,
+            "refs": "HntV_L4_B",
+            "amplis": "HntV_L4_B"
+        },
+        "HntV_L5_A": {
+            "start": 109343,
+            "end": 109718,
+            "strand": 1,
+            "refs": "HntV_L5_A",
+            "amplis": "HntV_L5_A"
+        },
+        "HntV_L6_B": {
+            "start": 109719,
+            "end": 110094,
+            "strand": 1,
+            "refs": "HntV_L6_B",
+            "amplis": "HntV_L6_B"
+        },
+        "HntV_L7_A": {
+            "start": 110095,
+            "end": 110469,
+            "strand": 1,
+            "refs": "HntV_L7_A",
+            "amplis": "HntV_L7_A"
+        },
+        "NYHV_M2_A": {
+            "start": 110470,
+            "end": 110695,
+            "strand": 1,
+            "refs": "NYHV_M2_A",
+            "amplis": "NYHV_M2_A"
+        },
+        "NYHV_M2_B": {
+            "start": 110696,
+            "end": 111019,
+            "strand": 1,
+            "refs": "NYHV_M2_B",
+            "amplis": "NYHV_M2_B"
+        },
+        "NYHV_M3_A": {
+            "start": 111020,
+            "end": 111304,
+            "strand": 1,
+            "refs": "NYHV_M3_A",
+            "amplis": "NYHV_M3_A"
+        },
+        "NYHV_M3_B": {
+            "start": 111305,
+            "end": 111590,
+            "strand": 1,
+            "refs": "NYHV_M3_B",
+            "amplis": "NYHV_M3_B"
+        },
+        "NYHV_M4_B": {
+            "start": 111591,
+            "end": 111923,
+            "strand": 1,
+            "refs": "NYHV_M4_B",
+            "amplis": "NYHV_M4_B"
+        },
+        "NYHV_M5_A": {
+            "start": 111924,
+            "end": 112293,
+            "strand": 1,
+            "refs": "NYHV_M5_A",
+            "amplis": "NYHV_M5_A"
+        },
+        "NYHV_M6_B": {
+            "start": 112294,
+            "end": 112642,
+            "strand": 1,
+            "refs": "NYHV_M6_B",
+            "amplis": "NYHV_M6_B"
+        },
+        "PuumV_L10_A": {
+            "start": 112643,
+            "end": 113015,
+            "strand": 1,
+            "refs": "PuumV_L10_A",
+            "amplis": "PuumV_L10_A"
+        },
+        "PuumV_L11_B": {
+            "start": 113016,
+            "end": 113383,
+            "strand": 1,
+            "refs": "PuumV_L11_B",
+            "amplis": "PuumV_L11_B"
+        },
+        "PuumV_L12_A": {
+            "start": 113384,
+            "end": 113757,
+            "strand": 1,
+            "refs": "PuumV_L12_A",
+            "amplis": "PuumV_L12_A"
+        },
+        "PuumV_L13_B": {
+            "start": 113758,
+            "end": 114133,
+            "strand": 1,
+            "refs": "PuumV_L13_B",
+            "amplis": "PuumV_L13_B"
+        },
+        "PuumV_L14_A": {
+            "start": 114134,
+            "end": 114509,
+            "strand": 1,
+            "refs": "PuumV_L14_A",
+            "amplis": "PuumV_L14_A"
+        },
+        "PuumV_L15_A": {
+            "start": 114510,
+            "end": 114803,
+            "strand": 1,
+            "refs": "PuumV_L15_A",
+            "amplis": "PuumV_L15_A"
+        },
+        "PuumV_L1_B": {
+            "start": 114804,
+            "end": 115176,
+            "strand": 1,
+            "refs": "PuumV_L1_B",
+            "amplis": "PuumV_L1_B"
+        },
+        "PuumV_L2_B": {
+            "start": 115177,
+            "end": 115552,
+            "strand": 1,
+            "refs": "PuumV_L2_B",
+            "amplis": "PuumV_L2_B"
+        },
+        "PuumV_L3_A": {
+            "start": 115553,
+            "end": 115918,
+            "strand": 1,
+            "refs": "PuumV_L3_A",
+            "amplis": "PuumV_L3_A"
+        },
+        "PuumV_L5_B": {
+            "start": 115919,
+            "end": 116294,
+            "strand": 1,
+            "refs": "PuumV_L5_B",
+            "amplis": "PuumV_L5_B"
+        },
+        "PuumV_L6_A": {
+            "start": 116295,
+            "end": 116668,
+            "strand": 1,
+            "refs": "PuumV_L6_A",
+            "amplis": "PuumV_L6_A"
+        },
+        "PuumV_L7_B": {
+            "start": 116669,
+            "end": 117039,
+            "strand": 1,
+            "refs": "PuumV_L7_B",
+            "amplis": "PuumV_L7_B"
+        },
+        "PuumV_L8_A": {
+            "start": 117040,
+            "end": 117413,
+            "strand": 1,
+            "refs": "PuumV_L8_A",
+            "amplis": "PuumV_L8_A"
+        },
+        "PuumV_L9_B": {
+            "start": 117414,
+            "end": 117732,
+            "strand": 1,
+            "refs": "PuumV_L9_B",
+            "amplis": "PuumV_L9_B"
+        },
+        "SaaV_L1_A": {
+            "start": 117733,
+            "end": 118108,
+            "strand": 1,
+            "refs": "SaaV_L1_A",
+            "amplis": "SaaV_L1_A"
+        },
+        "SaaV_L2_B": {
+            "start": 118109,
+            "end": 118483,
+            "strand": 1,
+            "refs": "SaaV_L2_B",
+            "amplis": "SaaV_L2_B"
+        },
+        "SaaV_L3_A": {
+            "start": 118484,
+            "end": 118835,
+            "strand": 1,
+            "refs": "SaaV_L3_A",
+            "amplis": "SaaV_L3_A"
+        },
+        "SaaV_L4_B": {
+            "start": 118836,
+            "end": 119207,
+            "strand": 1,
+            "refs": "SaaV_L4_B",
+            "amplis": "SaaV_L4_B"
+        },
+        "SaaV_L5_A": {
+            "start": 119208,
+            "end": 119583,
+            "strand": 1,
+            "refs": "SaaV_L5_A",
+            "amplis": "SaaV_L5_A"
+        },
+        "SeoV_L10_B": {
+            "start": 119584,
+            "end": 119900,
+            "strand": 1,
+            "refs": "SeoV_L10_B",
+            "amplis": "SeoV_L10_B"
+        },
+        "SeoV_L1_A": {
+            "start": 119901,
+            "end": 120254,
+            "strand": 1,
+            "refs": "SeoV_L1_A",
+            "amplis": "SeoV_L1_A"
+        },
+        "SeoV_L2_A": {
+            "start": 120255,
+            "end": 120630,
+            "strand": 1,
+            "refs": "SeoV_L2_A",
+            "amplis": "SeoV_L2_A"
+        },
+        "SeoV_L2_B": {
+            "start": 120631,
+            "end": 120821,
+            "strand": 1,
+            "refs": "SeoV_L2_B",
+            "amplis": "SeoV_L2_B"
+        },
+        "SeoV_L3_A": {
+            "start": 120822,
+            "end": 121128,
+            "strand": 1,
+            "refs": "SeoV_L3_A",
+            "amplis": "SeoV_L3_A"
+        },
+        "SeoV_L3_B": {
+            "start": 121129,
+            "end": 121494,
+            "strand": 1,
+            "refs": "SeoV_L3_B",
+            "amplis": "SeoV_L3_B"
+        },
+        "SeoV_L4_A": {
+            "start": 121495,
+            "end": 121850,
+            "strand": 1,
+            "refs": "SeoV_L4_A",
+            "amplis": "SeoV_L4_A"
+        },
+        "SeoV_L5_A": {
+            "start": 121851,
+            "end": 122222,
+            "strand": 1,
+            "refs": "SeoV_L5_A",
+            "amplis": "SeoV_L5_A"
+        },
+        "SeoV_L6_B": {
+            "start": 122223,
+            "end": 122534,
+            "strand": 1,
+            "refs": "SeoV_L6_B",
+            "amplis": "SeoV_L6_B"
+        },
+        "SeoV_L7_A": {
+            "start": 122535,
+            "end": 122902,
+            "strand": 1,
+            "refs": "SeoV_L7_A",
+            "amplis": "SeoV_L7_A"
+        },
+        "SeoV_L8_A": {
+            "start": 122903,
+            "end": 123137,
+            "strand": 1,
+            "refs": "SeoV_L8_A",
+            "amplis": "SeoV_L8_A"
+        },
+        "SeoV_L8_B": {
+            "start": 123138,
+            "end": 123485,
+            "strand": 1,
+            "refs": "SeoV_L8_B",
+            "amplis": "SeoV_L8_B"
+        },
+        "SeoV_L9_B": {
+            "start": 123486,
+            "end": 123776,
+            "strand": 1,
+            "refs": "SeoV_L9_B",
+            "amplis": "SeoV_L9_B"
+        },
+        "TulaV_1_A": {
+            "start": 123777,
+            "end": 124151,
+            "strand": 1,
+            "refs": "TulaV_1_A",
+            "amplis": "TulaV_1_A"
+        },
+        "TulaV_2_B": {
+            "start": 124152,
+            "end": 124508,
+            "strand": 1,
+            "refs": "TulaV_2_B",
+            "amplis": "TulaV_2_B"
+        },
+        "TulaV_3_A": {
+            "start": 124509,
+            "end": 124884,
+            "strand": 1,
+            "refs": "TulaV_3_A",
+            "amplis": "TulaV_3_A"
+        },
+        "TulaV_4_B": {
+            "start": 124885,
+            "end": 125260,
+            "strand": 1,
+            "refs": "TulaV_4_B",
+            "amplis": "TulaV_4_B"
+        },
+        "TulaV_5_A": {
+            "start": 125261,
+            "end": 125634,
+            "strand": 1,
+            "refs": "TulaV_5_A",
+            "amplis": "TulaV_5_A"
+        },
+        "HepB_1_B": {
+            "start": 125635,
+            "end": 126009,
+            "strand": 1,
+            "refs": "HepB_1_B",
+            "amplis": "HepB_1_B"
+        },
+        "HepB_2_A": {
+            "start": 126010,
+            "end": 126343,
+            "strand": 1,
+            "refs": "HepB_2_A",
+            "amplis": "HepB_2_A"
+        },
+        "HepB_3_B": {
+            "start": 126344,
+            "end": 126719,
+            "strand": 1,
+            "refs": "HepB_3_B",
+            "amplis": "HepB_3_B"
+        },
+        "HepC_2_A": {
+            "start": 126720,
+            "end": 127059,
+            "strand": 1,
+            "refs": "HepC_2_A",
+            "amplis": "HepC_2_A"
+        },
+        "HepC_3_A": {
+            "start": 127060,
+            "end": 127401,
+            "strand": 1,
+            "refs": "HepC_3_A",
+            "amplis": "HepC_3_A"
+        },
+        "HepC_4_A": {
+            "start": 127402,
+            "end": 127777,
+            "strand": 1,
+            "refs": "HepC_4_A",
+            "amplis": "HepC_4_A"
+        },
+        "HepC_5_A": {
+            "start": 127778,
+            "end": 128141,
+            "strand": 1,
+            "refs": "HepC_5_A",
+            "amplis": "HepC_5_A"
+        },
+        "HepC_6_B": {
+            "start": 128142,
+            "end": 128517,
+            "strand": 1,
+            "refs": "HepC_6_B",
+            "amplis": "HepC_6_B"
+        },
+        "HepC_7_B": {
+            "start": 128518,
+            "end": 128892,
+            "strand": 1,
+            "refs": "HepC_7_B",
+            "amplis": "HepC_7_B"
+        },
+        "HepC_8_B": {
+            "start": 128893,
+            "end": 129268,
+            "strand": 1,
+            "refs": "HepC_8_B",
+            "amplis": "HepC_8_B"
+        },
+        "HepC_9_B": {
+            "start": 129269,
+            "end": 129643,
+            "strand": 1,
+            "refs": "HepC_9_B",
+            "amplis": "HepC_9_B"
+        },
+        "HepA_10_A": {
+            "start": 129644,
+            "end": 130017,
+            "strand": 1,
+            "refs": "HepA_10_A",
+            "amplis": "HepA_10_A"
+        },
+        "HepA_10_B": {
+            "start": 130018,
+            "end": 130280,
+            "strand": 1,
+            "refs": "HepA_10_B",
+            "amplis": "HepA_10_B"
+        },
+        "HepA_11_A": {
+            "start": 130281,
+            "end": 130617,
+            "strand": 1,
+            "refs": "HepA_11_A",
+            "amplis": "HepA_11_A"
+        },
+        "HepA_1_A": {
+            "start": 130618,
+            "end": 130972,
+            "strand": 1,
+            "refs": "HepA_1_A",
+            "amplis": "HepA_1_A"
+        },
+        "HepA_2_B": {
+            "start": 130973,
+            "end": 131343,
+            "strand": 1,
+            "refs": "HepA_2_B",
+            "amplis": "HepA_2_B"
+        },
+        "HepA_3_A": {
+            "start": 131344,
+            "end": 131719,
+            "strand": 1,
+            "refs": "HepA_3_A",
+            "amplis": "HepA_3_A"
+        },
+        "HepA_4_B": {
+            "start": 131720,
+            "end": 132093,
+            "strand": 1,
+            "refs": "HepA_4_B",
+            "amplis": "HepA_4_B"
+        },
+        "HepA_5_A": {
+            "start": 132094,
+            "end": 132467,
+            "strand": 1,
+            "refs": "HepA_5_A",
+            "amplis": "HepA_5_A"
+        },
+        "HepA_6_B": {
+            "start": 132468,
+            "end": 132796,
+            "strand": 1,
+            "refs": "HepA_6_B",
+            "amplis": "HepA_6_B"
+        },
+        "HepA_7_A": {
+            "start": 132797,
+            "end": 133119,
+            "strand": 1,
+            "refs": "HepA_7_A",
+            "amplis": "HepA_7_A"
+        },
+        "HepA_8_B": {
+            "start": 133120,
+            "end": 133468,
+            "strand": 1,
+            "refs": "HepA_8_B",
+            "amplis": "HepA_8_B"
+        },
+        "HepA_9_A": {
+            "start": 133469,
+            "end": 133844,
+            "strand": 1,
+            "refs": "HepA_9_A",
+            "amplis": "HepA_9_A"
+        },
+        "HepE_1_A": {
+            "start": 133845,
+            "end": 134219,
+            "strand": 1,
+            "refs": "HepE_1_A",
+            "amplis": "HepE_1_A"
+        },
+        "HepE_2_B": {
+            "start": 134220,
+            "end": 134581,
+            "strand": 1,
+            "refs": "HepE_2_B",
+            "amplis": "HepE_2_B"
+        },
+        "HepE_3_A": {
+            "start": 134582,
+            "end": 134957,
+            "strand": 1,
+            "refs": "HepE_3_A",
+            "amplis": "HepE_3_A"
+        },
+        "HepE_3_B": {
+            "start": 134958,
+            "end": 135240,
+            "strand": 1,
+            "refs": "HepE_3_B",
+            "amplis": "HepE_3_B"
+        },
+        "HepE_4_A": {
+            "start": 135241,
+            "end": 135593,
+            "strand": 1,
+            "refs": "HepE_4_A",
+            "amplis": "HepE_4_A"
+        },
+        "HepE_5_B": {
+            "start": 135594,
+            "end": 135880,
+            "strand": 1,
+            "refs": "HepE_5_B",
+            "amplis": "HepE_5_B"
+        },
+        "HepE_6_A": {
+            "start": 135881,
+            "end": 136256,
+            "strand": 1,
+            "refs": "HepE_6_A",
+            "amplis": "HepE_6_A"
+        },
+        "HepE_7_B": {
+            "start": 136257,
+            "end": 136618,
+            "strand": 1,
+            "refs": "HepE_7_B",
+            "amplis": "HepE_7_B"
+        },
+        "LepSp_1_A": {
+            "start": 136619,
+            "end": 136844,
+            "strand": 1,
+            "refs": "LepSp_1_A",
+            "amplis": "LepSp_1_A"
+        },
+        "LepSp_1_B": {
+            "start": 136845,
+            "end": 137215,
+            "strand": 1,
+            "refs": "LepSp_1_B",
+            "amplis": "LepSp_1_B"
+        },
+        "LepSp_2_A": {
+            "start": 137216,
+            "end": 137405,
+            "strand": 1,
+            "refs": "LepSp_2_A",
+            "amplis": "LepSp_2_A"
+        },
+        "MRBGV_1_A": {
+            "start": 137406,
+            "end": 137730,
+            "strand": 1,
+            "refs": "MRBGV_1_A",
+            "amplis": "MRBGV_1_A"
+        },
+        "MRBGV_2_A": {
+            "start": 137731,
+            "end": 138021,
+            "strand": 1,
+            "refs": "MRBGV_2_A",
+            "amplis": "MRBGV_2_A"
+        },
+        "MRBGV_2_B": {
+            "start": 138022,
+            "end": 138377,
+            "strand": 1,
+            "refs": "MRBGV_2_B",
+            "amplis": "MRBGV_2_B"
+        },
+        "MRBGV_3_B": {
+            "start": 138378,
+            "end": 138748,
+            "strand": 1,
+            "refs": "MRBGV_3_B",
+            "amplis": "MRBGV_3_B"
+        },
+        "MRBGV_4_A": {
+            "start": 138749,
+            "end": 139104,
+            "strand": 1,
+            "refs": "MRBGV_4_A",
+            "amplis": "MRBGV_4_A"
+        },
+        "MRBGV_5_B": {
+            "start": 139105,
+            "end": 139480,
+            "strand": 1,
+            "refs": "MRBGV_5_B",
+            "amplis": "MRBGV_5_B"
+        },
+        "MRBGV_6_A": {
+            "start": 139481,
+            "end": 139824,
+            "strand": 1,
+            "refs": "MRBGV_6_A",
+            "amplis": "MRBGV_6_A"
+        },
+        "MRBGV_7_A": {
+            "start": 139825,
+            "end": 140192,
+            "strand": 1,
+            "refs": "MRBGV_7_A",
+            "amplis": "MRBGV_7_A"
+        },
+        "CCHV_L10_A": {
+            "start": 140193,
+            "end": 140568,
+            "strand": 1,
+            "refs": "CCHV_L10_A",
+            "amplis": "CCHV_L10_A"
+        },
+        "CCHV_L11_B": {
+            "start": 140569,
+            "end": 140944,
+            "strand": 1,
+            "refs": "CCHV_L11_B",
+            "amplis": "CCHV_L11_B"
+        },
+        "CCHV_L12_A": {
+            "start": 140945,
+            "end": 141320,
+            "strand": 1,
+            "refs": "CCHV_L12_A",
+            "amplis": "CCHV_L12_A"
+        },
+        "CCHV_L13_B": {
+            "start": 141321,
+            "end": 141696,
+            "strand": 1,
+            "refs": "CCHV_L13_B",
+            "amplis": "CCHV_L13_B"
+        },
+        "CCHV_L14_A": {
+            "start": 141697,
+            "end": 142047,
+            "strand": 1,
+            "refs": "CCHV_L14_A",
+            "amplis": "CCHV_L14_A"
+        },
+        "CCHV_L15_B": {
+            "start": 142048,
+            "end": 142420,
+            "strand": 1,
+            "refs": "CCHV_L15_B",
+            "amplis": "CCHV_L15_B"
+        },
+        "CCHV_L1_A": {
+            "start": 142421,
+            "end": 142748,
+            "strand": 1,
+            "refs": "CCHV_L1_A",
+            "amplis": "CCHV_L1_A"
+        },
+        "CCHV_L2_A": {
+            "start": 142749,
+            "end": 143122,
+            "strand": 1,
+            "refs": "CCHV_L2_A",
+            "amplis": "CCHV_L2_A"
+        },
+        "CCHV_L3_B": {
+            "start": 143123,
+            "end": 143497,
+            "strand": 1,
+            "refs": "CCHV_L3_B",
+            "amplis": "CCHV_L3_B"
+        },
+        "CCHV_L4_A": {
+            "start": 143498,
+            "end": 143852,
+            "strand": 1,
+            "refs": "CCHV_L4_A",
+            "amplis": "CCHV_L4_A"
+        },
+        "CCHV_L5_B": {
+            "start": 143853,
+            "end": 144220,
+            "strand": 1,
+            "refs": "CCHV_L5_B",
+            "amplis": "CCHV_L5_B"
+        },
+        "CCHV_L6_A": {
+            "start": 144221,
+            "end": 144582,
+            "strand": 1,
+            "refs": "CCHV_L6_A",
+            "amplis": "CCHV_L6_A"
+        },
+        "CCHV_L7_B": {
+            "start": 144583,
+            "end": 144932,
+            "strand": 1,
+            "refs": "CCHV_L7_B",
+            "amplis": "CCHV_L7_B"
+        },
+        "CCHV_L8_A": {
+            "start": 144933,
+            "end": 145301,
+            "strand": 1,
+            "refs": "CCHV_L8_A",
+            "amplis": "CCHV_L8_A"
+        },
+        "CCHV_L9_B": {
+            "start": 145302,
+            "end": 145618,
+            "strand": 1,
+            "refs": "CCHV_L9_B",
+            "amplis": "CCHV_L9_B"
+        },
+        "DGBV_L1_B": {
+            "start": 145619,
+            "end": 145966,
+            "strand": 1,
+            "refs": "DGBV_L1_B",
+            "amplis": "DGBV_L1_B"
+        },
+        "DGBV_L2_A": {
+            "start": 145967,
+            "end": 146342,
+            "strand": 1,
+            "refs": "DGBV_L2_A",
+            "amplis": "DGBV_L2_A"
+        },
+        "DGBV_L3_B": {
+            "start": 146343,
+            "end": 146711,
+            "strand": 1,
+            "refs": "DGBV_L3_B",
+            "amplis": "DGBV_L3_B"
+        },
+        "DGBV_L4_A": {
+            "start": 146712,
+            "end": 147067,
+            "strand": 1,
+            "refs": "DGBV_L4_A",
+            "amplis": "DGBV_L4_A"
+        },
+        "DGBV_L5_B": {
+            "start": 147068,
+            "end": 147443,
+            "strand": 1,
+            "refs": "DGBV_L5_B",
+            "amplis": "DGBV_L5_B"
+        },
+        "HtlV_L1_A": {
+            "start": 147444,
+            "end": 147819,
+            "strand": 1,
+            "refs": "HtlV_L1_A",
+            "amplis": "HtlV_L1_A"
+        },
+        "HtlV_L2_B": {
+            "start": 147820,
+            "end": 148194,
+            "strand": 1,
+            "refs": "HtlV_L2_B",
+            "amplis": "HtlV_L2_B"
+        },
+        "HtlV_M1_A": {
+            "start": 148195,
+            "end": 148570,
+            "strand": 1,
+            "refs": "HtlV_M1_A",
+            "amplis": "HtlV_M1_A"
+        },
+        "HtlV_M2_B": {
+            "start": 148571,
+            "end": 148917,
+            "strand": 1,
+            "refs": "HtlV_M2_B",
+            "amplis": "HtlV_M2_B"
+        },
+        "HtlV_S1_A": {
+            "start": 148918,
+            "end": 149288,
+            "strand": 1,
+            "refs": "HtlV_S1_A",
+            "amplis": "HtlV_S1_A"
+        },
+        "HtlV_S2_B": {
+            "start": 149289,
+            "end": 149664,
+            "strand": 1,
+            "refs": "HtlV_S2_B",
+            "amplis": "HtlV_S2_B"
+        },
+        "PTV_L1_B": {
+            "start": 149665,
+            "end": 149844,
+            "strand": 1,
+            "refs": "PTV_L1_B",
+            "amplis": "PTV_L1_B"
+        },
+        "PTV_L4_A": {
+            "start": 149845,
+            "end": 150181,
+            "strand": 1,
+            "refs": "PTV_L4_A",
+            "amplis": "PTV_L4_A"
+        },
+        "PTV_L5_A": {
+            "start": 150182,
+            "end": 150313,
+            "strand": 1,
+            "refs": "PTV_L5_A",
+            "amplis": "PTV_L5_A"
+        },
+        "PTV_L5_B": {
+            "start": 150314,
+            "end": 150676,
+            "strand": 1,
+            "refs": "PTV_L5_B",
+            "amplis": "PTV_L5_B"
+        },
+        "PTV_L8_B": {
+            "start": 150677,
+            "end": 151040,
+            "strand": 1,
+            "refs": "PTV_L8_B",
+            "amplis": "PTV_L8_B"
+        },
+        "RVFV_L1_B": {
+            "start": 151041,
+            "end": 151414,
+            "strand": 1,
+            "refs": "RVFV_L1_B",
+            "amplis": "RVFV_L1_B"
+        },
+        "RVFV_L2_A": {
+            "start": 151415,
+            "end": 151790,
+            "strand": 1,
+            "refs": "RVFV_L2_A",
+            "amplis": "RVFV_L2_A"
+        },
+        "RVFV_L3_B": {
+            "start": 151791,
+            "end": 152163,
+            "strand": 1,
+            "refs": "RVFV_L3_B",
+            "amplis": "RVFV_L3_B"
+        },
+        "RVFV_L4_A": {
+            "start": 152164,
+            "end": 152531,
+            "strand": 1,
+            "refs": "RVFV_L4_A",
+            "amplis": "RVFV_L4_A"
+        },
+        "RVFV_L5_B": {
+            "start": 152532,
+            "end": 152889,
+            "strand": 1,
+            "refs": "RVFV_L5_B",
+            "amplis": "RVFV_L5_B"
+        },
+        "RVFV_M1_A": {
+            "start": 152890,
+            "end": 153233,
+            "strand": 1,
+            "refs": "RVFV_M1_A",
+            "amplis": "RVFV_M1_A"
+        },
+        "RVFV_M2_B": {
+            "start": 153234,
+            "end": 153607,
+            "strand": 1,
+            "refs": "RVFV_M2_B",
+            "amplis": "RVFV_M2_B"
+        },
+        "RVFV_M3_A": {
+            "start": 153608,
+            "end": 153969,
+            "strand": 1,
+            "refs": "RVFV_M3_A",
+            "amplis": "RVFV_M3_A"
+        },
+        "RVFV_M4_A": {
+            "start": 153970,
+            "end": 154345,
+            "strand": 1,
+            "refs": "RVFV_M4_A",
+            "amplis": "RVFV_M4_A"
+        },
+        "RVFV_M4_B": {
+            "start": 154346,
+            "end": 154720,
+            "strand": 1,
+            "refs": "RVFV_M4_B",
+            "amplis": "RVFV_M4_B"
+        },
+        "RVFV_S1_A": {
+            "start": 154721,
+            "end": 155096,
+            "strand": 1,
+            "refs": "RVFV_S1_A",
+            "amplis": "RVFV_S1_A"
+        },
+        "RVFV_S2_B": {
+            "start": 155097,
+            "end": 155463,
+            "strand": 1,
+            "refs": "RVFV_S2_B",
+            "amplis": "RVFV_S2_B"
+        },
+        "RVFV_S3_A": {
+            "start": 155464,
+            "end": 155839,
+            "strand": 1,
+            "refs": "RVFV_S3_A",
+            "amplis": "RVFV_S3_A"
+        },
+        "SFS_L1_A": {
+            "start": 155840,
+            "end": 156214,
+            "strand": 1,
+            "refs": "SFS_L1_A",
+            "amplis": "SFS_L1_A"
+        },
+        "SFS_L1_B": {
+            "start": 156215,
+            "end": 156479,
+            "strand": 1,
+            "refs": "SFS_L1_B",
+            "amplis": "SFS_L1_B"
+        },
+        "SFS_L3_A": {
+            "start": 156480,
+            "end": 156852,
+            "strand": 1,
+            "refs": "SFS_L3_A",
+            "amplis": "SFS_L3_A"
+        },
+        "SFS_L3_B": {
+            "start": 156853,
+            "end": 157226,
+            "strand": 1,
+            "refs": "SFS_L3_B",
+            "amplis": "SFS_L3_B"
+        },
+        "SFS_L4_A": {
+            "start": 157227,
+            "end": 157598,
+            "strand": 1,
+            "refs": "SFS_L4_A",
+            "amplis": "SFS_L4_A"
+        },
+        "SFS_L4_B": {
+            "start": 157599,
+            "end": 157771,
+            "strand": 1,
+            "refs": "SFS_L4_B",
+            "amplis": "SFS_L4_B"
+        },
+        "SFS_L5_A": {
+            "start": 157772,
+            "end": 158116,
+            "strand": 1,
+            "refs": "SFS_L5_A",
+            "amplis": "SFS_L5_A"
+        },
+        "SFS_L6_B": {
+            "start": 158117,
+            "end": 158419,
+            "strand": 1,
+            "refs": "SFS_L6_B",
+            "amplis": "SFS_L6_B"
+        },
+        "SFS_L7_A": {
+            "start": 158420,
+            "end": 158795,
+            "strand": 1,
+            "refs": "SFS_L7_A",
+            "amplis": "SFS_L7_A"
+        },
+        "SFS_L8_B": {
+            "start": 158796,
+            "end": 159169,
+            "strand": 1,
+            "refs": "SFS_L8_B",
+            "amplis": "SFS_L8_B"
+        },
+        "SFTS_1_A": {
+            "start": 159170,
+            "end": 159544,
+            "strand": 1,
+            "refs": "SFTS_1_A",
+            "amplis": "SFTS_1_A"
+        },
+        "SFTS_2_B": {
+            "start": 159545,
+            "end": 159920,
+            "strand": 1,
+            "refs": "SFTS_2_B",
+            "amplis": "SFTS_2_B"
+        },
+        "SFTS_3_A": {
+            "start": 159921,
+            "end": 160296,
+            "strand": 1,
+            "refs": "SFTS_3_A",
+            "amplis": "SFTS_3_A"
+        },
+        "SFTS_4_B": {
+            "start": 160297,
+            "end": 160672,
+            "strand": 1,
+            "refs": "SFTS_4_B",
+            "amplis": "SFTS_4_B"
+        },
+        "SFTS_5_A": {
+            "start": 160673,
+            "end": 161046,
+            "strand": 1,
+            "refs": "SFTS_5_A",
+            "amplis": "SFTS_5_A"
+        },
+        "SFTS_6_B": {
+            "start": 161047,
+            "end": 161422,
+            "strand": 1,
+            "refs": "SFTS_6_B",
+            "amplis": "SFTS_6_B"
+        },
+        "SFTS_7_A": {
+            "start": 161423,
+            "end": 161797,
+            "strand": 1,
+            "refs": "SFTS_7_A",
+            "amplis": "SFTS_7_A"
+        },
+        "SFTS_8_B": {
+            "start": 161798,
+            "end": 162171,
+            "strand": 1,
+            "refs": "SFTS_8_B",
+            "amplis": "SFTS_8_B"
+        },
+        "SFTS_9_A": {
+            "start": 162172,
+            "end": 162546,
+            "strand": 1,
+            "refs": "SFTS_9_A",
+            "amplis": "SFTS_9_A"
+        },
+        "TosV_L1_A": {
+            "start": 162547,
+            "end": 162720,
+            "strand": 1,
+            "refs": "TosV_L1_A",
+            "amplis": "TosV_L1_A"
+        },
+        "TosV_L1_B": {
+            "start": 162721,
+            "end": 163096,
+            "strand": 1,
+            "refs": "TosV_L1_B",
+            "amplis": "TosV_L1_B"
+        },
+        "TosV_L2_A": {
+            "start": 163097,
+            "end": 163419,
+            "strand": 1,
+            "refs": "TosV_L2_A",
+            "amplis": "TosV_L2_A"
+        },
+        "TosV_L3_B": {
+            "start": 163420,
+            "end": 163638,
+            "strand": 1,
+            "refs": "TosV_L3_B",
+            "amplis": "TosV_L3_B"
+        },
+        "TosV_L4_A": {
+            "start": 163639,
+            "end": 163799,
+            "strand": 1,
+            "refs": "TosV_L4_A",
+            "amplis": "TosV_L4_A"
+        },
+        "TosV_L6_A": {
+            "start": 163800,
+            "end": 164174,
+            "strand": 1,
+            "refs": "TosV_L6_A",
+            "amplis": "TosV_L6_A"
+        },
+        "TosV_L7_B": {
+            "start": 164175,
+            "end": 164527,
+            "strand": 1,
+            "refs": "TosV_L7_B",
+            "amplis": "TosV_L7_B"
+        },
+        "TosV_L8_A": {
+            "start": 164528,
+            "end": 164727,
+            "strand": 1,
+            "refs": "TosV_L8_A",
+            "amplis": "TosV_L8_A"
+        },
+        "TosV_L9_B": {
+            "start": 164728,
+            "end": 165103,
+            "strand": 1,
+            "refs": "TosV_L9_B",
+            "amplis": "TosV_L9_B"
+        },
+        "Pfalci_A": {
+            "start": 165104,
+            "end": 165416,
+            "strand": 1,
+            "refs": "Pfalci_A",
+            "amplis": "Pfalci_A"
+        },
+        "Pmal_A": {
+            "start": 165417,
+            "end": 165735,
+            "strand": 1,
+            "refs": "Pmal_A",
+            "amplis": "Pmal_A"
+        },
+        "Pviv_A": {
+            "start": 165736,
+            "end": 166066,
+            "strand": 1,
+            "refs": "Pviv_A",
+            "amplis": "Pviv_A"
+        },
+        "Reo_L1_B": {
+            "start": 166067,
+            "end": 166442,
+            "strand": 1,
+            "refs": "Reo_L1_B",
+            "amplis": "Reo_L1_B"
+        },
+        "Reo_L2_A": {
+            "start": 166443,
+            "end": 166818,
+            "strand": 1,
+            "refs": "Reo_L2_A",
+            "amplis": "Reo_L2_A"
+        },
+        "Reo_L3_B": {
+            "start": 166819,
+            "end": 167180,
+            "strand": 1,
+            "refs": "Reo_L3_B",
+            "amplis": "Reo_L3_B"
+        },
+        "Reo_M1_A": {
+            "start": 167181,
+            "end": 167544,
+            "strand": 1,
+            "refs": "Reo_M1_A",
+            "amplis": "Reo_M1_A"
+        },
+        "Reo_M2_A": {
+            "start": 167545,
+            "end": 167920,
+            "strand": 1,
+            "refs": "Reo_M2_A",
+            "amplis": "Reo_M2_A"
+        },
+        "Reo_M3_B": {
+            "start": 167921,
+            "end": 168278,
+            "strand": 1,
+            "refs": "Reo_M3_B",
+            "amplis": "Reo_M3_B"
+        },
+        "Reo_S1_A": {
+            "start": 168279,
+            "end": 168653,
+            "strand": 1,
+            "refs": "Reo_S1_A",
+            "amplis": "Reo_S1_A"
+        },
+        "Reo_S2_B": {
+            "start": 168654,
+            "end": 169026,
+            "strand": 1,
+            "refs": "Reo_S2_B",
+            "amplis": "Reo_S2_B"
+        },
+        "Reo_S3_A": {
+            "start": 169027,
+            "end": 169398,
+            "strand": 1,
+            "refs": "Reo_S3_A",
+            "amplis": "Reo_S3_A"
+        },
+        "Reo_S4_B": {
+            "start": 169399,
+            "end": 169774,
+            "strand": 1,
+            "refs": "Reo_S4_B",
+            "amplis": "Reo_S4_B"
+        },
+        "BCV_1_B": {
+            "start": 169775,
+            "end": 170137,
+            "strand": 1,
+            "refs": "BCV_1_B",
+            "amplis": "BCV_1_B"
+        },
+        "mumps_F_A": {
+            "start": 170138,
+            "end": 170512,
+            "strand": 1,
+            "refs": "mumps_F_A",
+            "amplis": "mumps_F_A"
+        },
+        "mumps_HN_A": {
+            "start": 170513,
+            "end": 170888,
+            "strand": 1,
+            "refs": "mumps_HN_A",
+            "amplis": "mumps_HN_A"
+        },
+        "mumps_L1_B": {
+            "start": 170889,
+            "end": 171264,
+            "strand": 1,
+            "refs": "mumps_L1_B",
+            "amplis": "mumps_L1_B"
+        },
+        "mumps_L2_A": {
+            "start": 171265,
+            "end": 171621,
+            "strand": 1,
+            "refs": "mumps_L2_A",
+            "amplis": "mumps_L2_A"
+        },
+        "mumps_L3_B": {
+            "start": 171622,
+            "end": 171997,
+            "strand": 1,
+            "refs": "mumps_L3_B",
+            "amplis": "mumps_L3_B"
+        },
+        "mumps_L4_A": {
+            "start": 171998,
+            "end": 172364,
+            "strand": 1,
+            "refs": "mumps_L4_A",
+            "amplis": "mumps_L4_A"
+        },
+        "mumps_L5_B": {
+            "start": 172365,
+            "end": 172738,
+            "strand": 1,
+            "refs": "mumps_L5_B",
+            "amplis": "mumps_L5_B"
+        },
+        "mumps_M_A": {
+            "start": 172739,
+            "end": 173114,
+            "strand": 1,
+            "refs": "mumps_M_A",
+            "amplis": "mumps_M_A"
+        },
+        "mumps_NP_B": {
+            "start": 173115,
+            "end": 173490,
+            "strand": 1,
+            "refs": "mumps_NP_B",
+            "amplis": "mumps_NP_B"
+        },
+        "mumps_VP_A": {
+            "start": 173491,
+            "end": 173866,
+            "strand": 1,
+            "refs": "mumps_VP_A",
+            "amplis": "mumps_VP_A"
+        },
+        "UukV_L1_A": {
+            "start": 173867,
+            "end": 174233,
+            "strand": 1,
+            "refs": "UukV_L1_A",
+            "amplis": "UukV_L1_A"
+        },
+        "UukV_L2_A": {
+            "start": 174234,
+            "end": 174505,
+            "strand": 1,
+            "refs": "UukV_L2_A",
+            "amplis": "UukV_L2_A"
+        },
+        "UukV_L2_B": {
+            "start": 174506,
+            "end": 174766,
+            "strand": 1,
+            "refs": "UukV_L2_B",
+            "amplis": "UukV_L2_B"
+        },
+        "UukV_L3_A": {
+            "start": 174767,
+            "end": 174998,
+            "strand": 1,
+            "refs": "UukV_L3_A",
+            "amplis": "UukV_L3_A"
+        },
+        "UukV_L3_B": {
+            "start": 174999,
+            "end": 175346,
+            "strand": 1,
+            "refs": "UukV_L3_B",
+            "amplis": "UukV_L3_B"
+        },
+        "UukV_L4_B": {
+            "start": 175347,
+            "end": 175712,
+            "strand": 1,
+            "refs": "UukV_L4_B",
+            "amplis": "UukV_L4_B"
+        },
+        "UukV_L5_A": {
+            "start": 175713,
+            "end": 176088,
+            "strand": 1,
+            "refs": "UukV_L5_A",
+            "amplis": "UukV_L5_A"
+        },
+        "UukV_L6_B": {
+            "start": 176089,
+            "end": 176460,
+            "strand": 1,
+            "refs": "UukV_L6_B",
+            "amplis": "UukV_L6_B"
+        },
+        "UukV_L7_A": {
+            "start": 176461,
+            "end": 176834,
+            "strand": 1,
+            "refs": "UukV_L7_A",
+            "amplis": "UukV_L7_A"
+        },
+        "VACWR011_B": {
+            "start": 176835,
+            "end": 177204,
+            "strand": 1,
+            "refs": "VACWR011_B",
+            "amplis": "VACWR011_B"
+        },
+        "VACWR068_A": {
+            "start": 177205,
+            "end": 177575,
+            "strand": 1,
+            "refs": "VACWR068_A",
+            "amplis": "VACWR068_A"
+        },
+        "VACWR078_B": {
+            "start": 177576,
+            "end": 177951,
+            "strand": 1,
+            "refs": "VACWR078_B",
+            "amplis": "VACWR078_B"
+        },
+        "VACWR098_A": {
+            "start": 177952,
+            "end": 178325,
+            "strand": 1,
+            "refs": "VACWR098_A",
+            "amplis": "VACWR098_A"
+        },
+        "VACWR102_A": {
+            "start": 178326,
+            "end": 178699,
+            "strand": 1,
+            "refs": "VACWR102_A",
+            "amplis": "VACWR102_A"
+        },
+        "VACWR110_B": {
+            "start": 178700,
+            "end": 179037,
+            "strand": 1,
+            "refs": "VACWR110_B",
+            "amplis": "VACWR110_B"
+        },
+        "VACWR129_B": {
+            "start": 179038,
+            "end": 179411,
+            "strand": 1,
+            "refs": "VACWR129_B",
+            "amplis": "VACWR129_B"
+        },
+        "VACWR144_A": {
+            "start": 179412,
+            "end": 179787,
+            "strand": 1,
+            "refs": "VACWR144_A",
+            "amplis": "VACWR144_A"
+        },
+        "VACWR176_B": {
+            "start": 179788,
+            "end": 180163,
+            "strand": 1,
+            "refs": "VACWR176_B",
+            "amplis": "VACWR176_B"
+        }
+    }
+}

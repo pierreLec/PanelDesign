@@ -1,0 +1,370 @@
+{
+    "label": "Panel Respi Juin 2025",
+    "length": 92909,
+    "genes": {
+        "Bordetella": {
+            "start": 1,
+            "end": 1432,
+            "strand": 1,
+            "refs": "Bordetella",
+            "amplis": "Bordetella"
+        },
+        "Chlamydophila": {
+            "start": 1433,
+            "end": 1860,
+            "strand": 1,
+            "refs": "Chlamydophila",
+            "amplis": "Chlamydophila"
+        },
+        "Epstein": {
+            "start": 1861,
+            "end": 3367,
+            "strand": 1,
+            "refs": "Epstein",
+            "amplis": "Epstein"
+        },
+        "Hantaan1": {
+            "start": 3368,
+            "end": 4379,
+            "strand": 1,
+            "refs": "Hantaan1",
+            "amplis": "Hantaan1"
+        },
+        "Hantaan2": {
+            "start": 4380,
+            "end": 4910,
+            "strand": 1,
+            "refs": "Hantaan2",
+            "amplis": "Hantaan2"
+        },
+        "Hendra": {
+            "start": 4911,
+            "end": 5852,
+            "strand": 1,
+            "refs": "Hendra",
+            "amplis": "Hendra"
+        },
+        "Herpes": {
+            "start": 5853,
+            "end": 7036,
+            "strand": 1,
+            "refs": "Herpes",
+            "amplis": "Herpes"
+        },
+        "Adenop1": {
+            "start": 7037,
+            "end": 8364,
+            "strand": 1,
+            "refs": "Adenop1",
+            "amplis": "Adenop1"
+        },
+        "Adenop2": {
+            "start": 8365,
+            "end": 9230,
+            "strand": 1,
+            "refs": "Adenop2",
+            "amplis": "Adenop2"
+        },
+        "Adenop3": {
+            "start": 9231,
+            "end": 10547,
+            "strand": 1,
+            "refs": "Adenop3",
+            "amplis": "Adenop3"
+        },
+        "Adenop4": {
+            "start": 10548,
+            "end": 11852,
+            "strand": 1,
+            "refs": "Adenop4",
+            "amplis": "Adenop4"
+        },
+        "Adenop5": {
+            "start": 11853,
+            "end": 13052,
+            "strand": 1,
+            "refs": "Adenop5",
+            "amplis": "Adenop5"
+        },
+        "Adenop6": {
+            "start": 13053,
+            "end": 14355,
+            "strand": 1,
+            "refs": "Adenop6",
+            "amplis": "Adenop6"
+        },
+        "Adenop7": {
+            "start": 14356,
+            "end": 15666,
+            "strand": 1,
+            "refs": "Adenop7",
+            "amplis": "Adenop7"
+        },
+        "Adenop8": {
+            "start": 15667,
+            "end": 16976,
+            "strand": 1,
+            "refs": "Adenop8",
+            "amplis": "Adenop8"
+        },
+        "Boca": {
+            "start": 16977,
+            "end": 18216,
+            "strand": 1,
+            "refs": "Boca",
+            "amplis": "Boca"
+        },
+        "229E": {
+            "start": 18217,
+            "end": 19303,
+            "strand": 1,
+            "refs": "229E",
+            "amplis": "229E"
+        },
+        "HKU1": {
+            "start": 19304,
+            "end": 20535,
+            "strand": 1,
+            "refs": "HKU1",
+            "amplis": "HKU1"
+        },
+        "NL63": {
+            "start": 20536,
+            "end": 21656,
+            "strand": 1,
+            "refs": "NL63",
+            "amplis": "NL63"
+        },
+        "OC43": {
+            "start": 21657,
+            "end": 22956,
+            "strand": 1,
+            "refs": "OC43",
+            "amplis": "OC43"
+        },
+        "Cytomega": {
+            "start": 22957,
+            "end": 24309,
+            "strand": 1,
+            "refs": "Cytomega",
+            "amplis": "Cytomega"
+        },
+        "Metapneumo1": {
+            "start": 24310,
+            "end": 25576,
+            "strand": 1,
+            "refs": "Metapneumo1",
+            "amplis": "Metapneumo1"
+        },
+        "Metapneumo2": {
+            "start": 25577,
+            "end": 26843,
+            "strand": 1,
+            "refs": "Metapneumo2",
+            "amplis": "Metapneumo2"
+        },
+        "Parecho": {
+            "start": 26844,
+            "end": 27921,
+            "strand": 1,
+            "refs": "Parecho",
+            "amplis": "Parecho"
+        },
+        "Syncytial": {
+            "start": 27922,
+            "end": 29127,
+            "strand": 1,
+            "refs": "Syncytial",
+            "amplis": "Syncytial"
+        },
+        "FluA_7M_a1": {
+            "start": 29128,
+            "end": 30110,
+            "strand": 1,
+            "refs": "FluA_7M_a1",
+            "amplis": "FluA_7M_a1"
+        },
+        "FluA_7M_a2": {
+            "start": 30111,
+            "end": 31001,
+            "strand": 1,
+            "refs": "FluA_7M_a2",
+            "amplis": "FluA_7M_a1"
+        },
+        "FluA_6NA_a1": {
+            "start": 31002,
+            "end": 32455,
+            "strand": 1,
+            "refs": "FluA_6NA_a1",
+            "amplis": "FluA_6NA_a1"
+        },
+        "FluA_6NA_a2": {
+            "start": 32456,
+            "end": 33814,
+            "strand": 1,
+            "refs": "FluA_6NA_a2",
+            "amplis": "FluA_6NA_a2"
+        },
+        "FluA_6NA_a3": {
+            "start": 33815,
+            "end": 35058,
+            "strand": 1,
+            "refs": "FluA_6NA_a3",
+            "amplis": "FluA_6NA_a3"
+        },
+        "FluA_6NA_a4": {
+            "start": 35059,
+            "end": 36299,
+            "strand": 1,
+            "refs": "FluA_6NA_a4",
+            "amplis": "FluA_6NA_a4"
+        },
+        "FluA_6NA_a5": {
+            "start": 36300,
+            "end": 37710,
+            "strand": 1,
+            "refs": "FluA_6NA_a5",
+            "amplis": "FluA_6NA_a5"
+        },
+        "FluB_4HA_a1": {
+            "start": 37711,
+            "end": 38967,
+            "strand": 1,
+            "refs": "FluB_4HA_a1",
+            "amplis": "FluB_4HA_a1"
+        },
+        "FluB_4HA_a2": {
+            "start": 38968,
+            "end": 40187,
+            "strand": 1,
+            "refs": "FluB_4HA_a2",
+            "amplis": "FluB_4HA_a2"
+        },
+        "FluB_7M_a1": {
+            "start": 40188,
+            "end": 41348,
+            "strand": 1,
+            "refs": "FluB_7M_a1",
+            "amplis": "FluB_7M_a1"
+        },
+        "FluB_6NA_a1": {
+            "start": 41349,
+            "end": 42509,
+            "strand": 1,
+            "refs": "FluB_6NA_a1",
+            "amplis": "FluB_6NA_a1"
+        },
+        "FluC_4HA_a1": {
+            "start": 42510,
+            "end": 43954,
+            "strand": 1,
+            "refs": "FluC_4HA_a1",
+            "amplis": "FluC_4HA_a1"
+        },
+        "Legionella": {
+            "start": 43955,
+            "end": 45434,
+            "strand": 1,
+            "refs": "Legionella",
+            "amplis": "Legionella"
+        },
+        "Measles": {
+            "start": 45435,
+            "end": 46775,
+            "strand": 1,
+            "refs": "Measles",
+            "amplis": "Measles"
+        },
+        "Mumps": {
+            "start": 46776,
+            "end": 48030,
+            "strand": 1,
+            "refs": "Mumps",
+            "amplis": "Mumps"
+        },
+        "MERS": {
+            "start": 48031,
+            "end": 49644,
+            "strand": 1,
+            "refs": "MERS",
+            "amplis": "MERS"
+        },
+        "Mycoplasma": {
+            "start": 49645,
+            "end": 51189,
+            "strand": 1,
+            "refs": "Mycoplasma",
+            "amplis": "Mycoplasma"
+        },
+        "Nipah": {
+            "start": 51190,
+            "end": 52675,
+            "strand": 1,
+            "refs": "Nipah",
+            "amplis": "Nipah"
+        },
+        "Respiro1": {
+            "start": 52676,
+            "end": 54177,
+            "strand": 1,
+            "refs": "Respiro1",
+            "amplis": "Respiro1"
+        },
+        "Respiro2": {
+            "start": 54178,
+            "end": 55531,
+            "strand": 1,
+            "refs": "Respiro2",
+            "amplis": "Respiro2"
+        },
+        "Respiro3": {
+            "start": 55532,
+            "end": 56905,
+            "strand": 1,
+            "refs": "Respiro3",
+            "amplis": "Respiro3"
+        },
+        "Respiro4": {
+            "start": 56906,
+            "end": 58367,
+            "strand": 1,
+            "refs": "Respiro4",
+            "amplis": "Respiro4"
+        },
+        "Rhino": {
+            "start": 58368,
+            "end": 59350,
+            "strand": 1,
+            "refs": "Rhino",
+            "amplis": "Rhino"
+        },
+        "Entero": {
+            "start": 59351,
+            "end": 60412,
+            "strand": 1,
+            "refs": "Entero",
+            "amplis": "Entero"
+        },
+        "SARS-cov12": {
+            "start": 60413,
+            "end": 90183,
+            "strand": 1,
+            "refs": "SARS-cov12",
+            "amplis": "SARS-cov1-2a,SARS-cov1-2b,SARS-cov1-2c"
+        },
+        "Strepto": {
+            "start": 90184,
+            "end": 91569,
+            "strand": 1,
+            "refs": "Strepto",
+            "amplis": "Strepto"
+        },
+        "Varizella": {
+            "start": 91570,
+            "end": 92909,
+            "strand": 1,
+            "refs": "Varizella",
+            "amplis": "Varizella"
+        }
+    }
+}
